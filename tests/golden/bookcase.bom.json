@@ -1,0 +1,83 @@
+{
+  "lines": [
+    {
+      "class": "hardware",
+      "cost": 7.0,
+      "measure": "count",
+      "name": "Brad nails 18 ga, 1 in",
+      "needed": 40,
+      "purchased": 1000,
+      "sku": "brad-18ga-1in",
+      "source": "joints",
+      "to_buy": 1,
+      "unit": "pack",
+      "waste": 0.96
+    },
+    {
+      "class": "sheet",
+      "cost": 48.0,
+      "measure": "area_mm2",
+      "name": "Birch plywood 1/4 in, 4x8 ft",
+      "needed": 1393545.6,
+      "purchased": 2972897.28,
+      "sku": "ply-birch-1q-4x8",
+      "source": "cutplan",
+      "to_buy": 1,
+      "unit": "ea",
+      "waste": 0.5313
+    },
+    {
+      "class": "sheet",
+      "cost": 92.0,
+      "measure": "area_mm2",
+      "name": "Birch plywood 3/4 in, 4x8 ft",
+      "needed": 2090608.2,
+      "purchased": 2972897.28,
+      "sku": "ply-birch-3q-4x8",
+      "source": "cutplan",
+      "to_buy": 1,
+      "unit": "ea",
+      "waste": 0.2968
+    },
+    {
+      "class": "hardware",
+      "cost": 8.0,
+      "measure": "count",
+      "name": "Pocket screws 1-1/4 in, fine thread",
+      "needed": 8,
+      "purchased": 100,
+      "sku": "pocket-screw-1q25-fine",
+      "source": "joints",
+      "to_buy": 1,
+      "unit": "pack",
+      "waste": 0.92
+    },
+    {
+      "class": "lumber",
+      "cost": 28.5,
+      "measure": "length_mm",
+      "name": "Poplar 1x2 x 8 ft",
+      "needed": 5029.6,
+      "purchased": 7315.2,
+      "sku": "poplar-1x2-8ft",
+      "source": "cutplan",
+      "to_buy": 3,
+      "unit": "ea",
+      "waste": 0.3124
+    },
+    {
+      "class": "finish",
+      "cost": 48.0,
+      "measure": "m2_coats",
+      "name": "Waterborne polyurethane, quart",
+      "needed": 15.377,
+      "purchased": 18.0,
+      "sku": "waterborne-poly",
+      "source": "finish",
+      "to_buy": 2,
+      "unit": "qt",
+      "waste": 0.1457
+    }
+  ],
+  "total_cost": 231.5
+}

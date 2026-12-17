@@ -1,0 +1,11 @@
+# Fasteners (counted, bought in packs) and finishes (bought by the unit; coverage in m2 per unit per coat).
+# Coverage values are [G] and flagged unverified; prices are placeholders.
+stock:
+  - {sku: pocket-screw-1q25-fine, class: hardware, name: "Pocket screws 1-1/4 in, fine thread", pack: 100,  unit: pack, price: 8.00}
+  - {sku: brad-18ga-1in,          class: hardware, name: "Brad nails 18 ga, 1 in",              pack: 1000, unit: pack, price: 7.00}
+  - {sku: dowel-3-8x2,            class: hardware, name: "Fluted dowel pins 3/8 x 2 in",        pack: 100,  unit: pack, price: 9.00}
+  - {sku: staple-3-8-crown,       class: hardware, name: "Staples 3/8 in crown",                pack: 1000, unit: pack, price: 6.00}
+  - {sku: screw-selfdrill-10x2,   class: hardware, name: "Self-drilling screws #10 x 2 in",     pack: 100,  unit: pack, price: 12.00}
+  - {sku: waterborne-poly, class: finish, name: "Waterborne polyurethane, quart", coverage_m2: 9.0,  unit: qt, price: 24.00}
+  - {sku: danish-oil,      class: finish, name: "Danish oil, quart",              coverage_m2: 10.0, unit: qt, price: 22.00}
+  - {sku: enamel-satin-black, class: finish, name: "Satin black enamel, quart",   coverage_m2: 8.0,  unit: qt, price: 26.00}

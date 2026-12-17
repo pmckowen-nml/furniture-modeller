@@ -1,0 +1,47 @@
+# Seed design (default, easy to replace): welded steel bench with 2x4 pine slats. Schema v1.
+# Axes: x length, y depth (front is 0), z height. Tube is 1 in square, 14 ga.
+schema_version: 1
+slug: steel-bench
+name: "Steel bench, welded 1 in tube frame with pine slats"
+kind: bench
+status: draft
+parameters:
+  length: 46in
+  height: 18in
+  tube: 25.4           # 1 in square tube
+  slats: 4
+  slat_w: 89           # nominal 2x4, actual 88.9
+  slat_t: 38           # actual 38.1
+  slat_gap: 12
+  depth: slats * slat_w + (slats - 1) * slat_gap
+  leg_h: height - slat_t - tube
+overall: {w: length, d: depth, h: height}
+materials:
+  tube_sq:  {class: tube,   stock: tube-sq-1x1-14ga-20ft}
+  pine_2x4: {class: lumber, stock: pine-2x4-8ft}
+parts:
+  - {id: leg_front, layer: frame, material: tube_sq, l: leg_h, w: tube, t: tube,
+     repeat: {n: 2, pitch: [length - tube, 0, 0]},
+     box: {pos: [0, 0, 0], size: [tube, tube, leg_h]}}
+  - {id: leg_back, layer: frame, material: tube_sq, l: leg_h, w: tube, t: tube,
+     repeat: {n: 2, pitch: [length - tube, 0, 0]},
+     box: {pos: [0, depth - tube, 0], size: [tube, tube, leg_h]}}
+  - {id: rail_long, layer: frame, material: tube_sq, l: length, w: tube, t: tube,
+     repeat: {n: 2, pitch: [0, depth - tube, 0]},
+     box: {pos: [0, 0, leg_h], size: [length, tube, tube]}}
+  - {id: rail_end, layer: frame, material: tube_sq, l: depth - 2*tube, w: tube, t: tube,
+     repeat: {n: 2, pitch: [length - tube, 0, 0]},
+     box: {pos: [0, tube, leg_h], size: [tube, depth - 2*tube, tube]}}
+  - {id: rail_mid, layer: frame, material: tube_sq, l: depth - 2*tube, w: tube, t: tube,
+     box: {pos: [(length - tube) / 2, tube, leg_h], size: [tube, depth - 2*tube, tube]}}
+  - {id: slat, layer: suspension, material: pine_2x4, l: length, w: slat_w, t: slat_t,
+     repeat: {n: slats, pitch: [0, slat_w + slat_gap, 0]},
+     box: {pos: [0, 0, leg_h + tube], size: [length, slat_w, slat_t]}}
+joints:
+  - {type: fillet_weld, a: [leg_front, leg_back], b: rail_long}
+  - {type: fillet_weld, a: rail_end, b: rail_long}
+  - {type: fillet_weld, a: rail_mid, b: rail_long}
+  - {type: butt, a: slat, b: [rail_long, rail_mid, rail_end], fasteners: {sku: screw-selfdrill-10x2, qty: 1}}
+finish:
+  - {parts: [leg_front, leg_back, rail_long, rail_end, rail_mid], sand: [80], coats: [{product: enamel-satin-black, n: 2}]}
+  - {parts: [slat], sand: [120, 180], coats: [{product: danish-oil, n: 2}]}

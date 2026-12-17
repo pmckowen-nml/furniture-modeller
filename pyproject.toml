@@ -1,0 +1,26 @@
+[project]
+name = "furniture-modeller"
+version = "0.1.0"
+description = "Furniture as data: BOM, cut plans, build steps and checks from a design document."
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6", "jsonschema>=4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+furniture = "furniture_core.cli:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["furniture_core"]
+
+[tool.setuptools.package-data]
+furniture_core = ["schema/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

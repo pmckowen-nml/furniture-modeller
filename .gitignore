@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+game/.godot/
+build/
+game/assets/_cache/
+# Third-party CC0 assets: not committed; game/tools/assets/restore.py downloads them.
+/game/assets/hdri/*/*.hdr
+/game/assets/materials/*/*.jpg
+/game/assets/models/*/*.gltf
+/game/assets/models/*/*.bin
+/game/assets/models/*/textures/*.jpg
+.DS_Store

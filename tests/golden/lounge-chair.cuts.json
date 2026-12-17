@@ -1,0 +1,153 @@
+{
+  "plans": [
+    {
+      "end_trim": 12.0,
+      "kerf": 3.2,
+      "kind": "1d",
+      "sku": "ash-1x4-8ft",
+      "stock": [
+        {
+          "cuts": [
+            {
+              "length": 686.0,
+              "part": "rail_side_1"
+            },
+            {
+              "length": 686.0,
+              "part": "rail_side_2"
+            },
+            {
+              "length": 635.1999999999999,
+              "part": "rail_back_1"
+            }
+          ],
+          "n": 1,
+          "offcut": 400.8,
+          "used": 2013.6
+        },
+        {
+          "cuts": [
+            {
+              "length": 635.1999999999999,
+              "part": "rail_back_2"
+            },
+            {
+              "length": 635.1999999999999,
+              "part": "rail_front"
+            },
+            {
+              "length": 635.1999999999999,
+              "part": "rail_rear"
+            }
+          ],
+          "n": 2,
+          "offcut": 502.4,
+          "used": 1912.0
+        }
+      ],
+      "stock_length": 2438.4
+    },
+    {
+      "end_trim": 12.0,
+      "kerf": 3.2,
+      "kind": "1d",
+      "sku": "ash-2x2-8ft",
+      "stock": [
+        {
+          "cuts": [
+            {
+              "length": 812.8,
+              "part": "post_back_1"
+            },
+            {
+              "length": 812.8,
+              "part": "post_back_2"
+            },
+            {
+              "length": 406.4,
+              "part": "leg_front_1"
+            }
+          ],
+          "n": 1,
+          "offcut": 376.0,
+          "used": 2038.4
+        },
+        {
+          "cuts": [
+            {
+              "length": 406.4,
+              "part": "leg_front_2"
+            }
+          ],
+          "n": 2,
+          "offcut": 2008.0,
+          "used": 406.4
+        }
+      ],
+      "stock_length": 2438.4
+    },
+    {
+      "kerf": 2.0,
+      "kind": "2d",
+      "sheet": [
+        1828.8,
+        1219.2
+      ],
+      "sku": "foam-hd-4in-48x72",
+      "stock": [
+        {
+          "n": 1,
+          "offcut_area": 1714764.16,
+          "placements": [
+            {
+              "h": 711.1999999999999,
+              "part": "cushion",
+              "rotated": false,
+              "w": 724.0,
+              "x": 0.0,
+              "y": 0.0
+            }
+          ],
+          "used_area": 514908.8
+        }
+      ]
+    },
+    {
+      "end_trim": 0.0,
+      "kerf": 0.0,
+      "kind": "1d",
+      "sku": "webbing-jute-2in-30yd",
+      "stock": [
+        {
+          "cuts": [
+            {
+              "length": 762.0,
+              "part": "webbing_1"
+            },
+            {
+              "length": 762.0,
+              "part": "webbing_2"
+            },
+            {
+              "length": 762.0,
+              "part": "webbing_3"
+            },
+            {
+              "length": 762.0,
+              "part": "webbing_4"
+            },
+            {
+              "length": 762.0,
+              "part": "webbing_5"
+            }
+          ],
+          "n": 1,
+          "offcut": 23622.0,
+          "used": 3810.0
+        }
+      ],
+      "stock_length": 27432.0
+    }
+  ],
+  "unplaced": []
+}

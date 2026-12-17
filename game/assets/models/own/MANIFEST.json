@@ -1,0 +1,211 @@
+{
+ "assets": [
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    1.0,
+    0.16,
+    0.95
+   ],
+   "files": [
+    {
+     "bytes": 95904,
+     "file": "bar_clamps.glb",
+     "sha256": "eadcbb615d52a7d0d2135ec5b1faa28e04b814485df170c140ed155a9b1d597f"
+    }
+   ],
+   "id": "bar_clamps",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 3236
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    0.5,
+    0.4291,
+    0.4469
+   ],
+   "files": [
+    {
+     "bytes": 165820,
+     "file": "chop_saw.glb",
+     "sha256": "477710ef9877e8070b96ba735570f8967096aa016277d53f1401167197a0ee6e"
+    }
+   ],
+   "id": "chop_saw",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 5596
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    0.604,
+    0.3,
+    1.7998
+   ],
+   "files": [
+    {
+     "bytes": 508364,
+     "file": "figure.glb",
+     "sha256": "109c7f7a99980da6e1fbda2a757e8696cb8e073f6374d7406f590d042f101ec3"
+    }
+   ],
+   "id": "figure",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 20028
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    1.8,
+    1.5,
+    2.5
+   ],
+   "files": [
+    {
+     "bytes": 131404,
+     "file": "finish_booth.glb",
+     "sha256": "379ee874dabf5fb20c807a32b7be524a1c4ce033fb4903bb8e048e9a9a62889b"
+    }
+   ],
+   "id": "finish_booth",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 4584
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    0.9,
+    0.64,
+    0.76
+   ],
+   "files": [
+    {
+     "bytes": 130488,
+     "file": "foam_cutter.glb",
+     "sha256": "3d5712ba7c5a7b021280b9187ee9785c6a8155aad81e08d91d1511d13bc47e3a"
+    }
+   ],
+   "id": "foam_cutter",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 4196
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    0.62,
+    0.96,
+    0.4625
+   ],
+   "files": [
+    {
+     "bytes": 171456,
+     "file": "mitre_saw.glb",
+     "sha256": "35f1707fd578b4289c69a59eb14effa4530cde44f36be1ee6b30d9116d079a3d"
+    }
+   ],
+   "id": "mitre_saw",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 5768
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    0.465,
+    0.21,
+    0.355
+   ],
+   "files": [
+    {
+     "bytes": 111636,
+     "file": "sewing_machine.glb",
+     "sha256": "37931f957f291a06a444f9d6908b54012cded8bd79bda8409e67480f314f9714"
+    }
+   ],
+   "id": "sewing_machine",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 3816
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    1.36,
+    0.87,
+    0.92
+   ],
+   "files": [
+    {
+     "bytes": 154476,
+     "file": "table_saw.glb",
+     "sha256": "8a5ba11a75570ec4f8f0815c156c9e6548c1a2e6b84d7febb0f89912bc87e2a1"
+    }
+   ],
+   "id": "table_saw",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 5088
+  },
+  {
+   "authors": [
+    "Patrick McKowen"
+   ],
+   "build_script": "game/tools/blender/build_tools.py",
+   "dimensions_m": [
+    1.1363,
+    1.6,
+    0.925
+   ],
+   "files": [
+    {
+     "bytes": 366608,
+     "file": "weld_table.glb",
+     "sha256": "6081cd597dfa622563d57cbe6edd99f47fae3213ed06bd27bea43742356aa829"
+    }
+   ],
+   "id": "weld_table",
+   "kind": "model",
+   "license": "CC0-1.0",
+   "source": "built in Blender for this project",
+   "triangles": 9828
+  }
+ ]
+}

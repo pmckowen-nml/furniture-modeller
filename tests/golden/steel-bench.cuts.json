@@ -1,0 +1,96 @@
+{
+  "plans": [
+    {
+      "end_trim": 12.0,
+      "kerf": 3.2,
+      "kind": "1d",
+      "sku": "pine-2x4-8ft",
+      "stock": [
+        {
+          "cuts": [
+            {
+              "length": 1168.3999999999999,
+              "part": "slat_1"
+            },
+            {
+              "length": 1168.3999999999999,
+              "part": "slat_2"
+            }
+          ],
+          "n": 1,
+          "offcut": 74.4,
+          "used": 2340.0
+        },
+        {
+          "cuts": [
+            {
+              "length": 1168.3999999999999,
+              "part": "slat_3"
+            },
+            {
+              "length": 1168.3999999999999,
+              "part": "slat_4"
+            }
+          ],
+          "n": 2,
+          "offcut": 74.4,
+          "used": 2340.0
+        }
+      ],
+      "stock_length": 2438.4
+    },
+    {
+      "end_trim": 6.0,
+      "kerf": 2.0,
+      "kind": "1d",
+      "sku": "tube-sq-1x1-14ga-20ft",
+      "stock": [
+        {
+          "cuts": [
+            {
+              "length": 1168.3999999999999,
+              "part": "rail_long_1"
+            },
+            {
+              "length": 1168.3999999999999,
+              "part": "rail_long_2"
+            },
+            {
+              "length": 393.8,
+              "part": "leg_back_1"
+            },
+            {
+              "length": 393.8,
+              "part": "leg_back_2"
+            },
+            {
+              "length": 393.8,
+              "part": "leg_front_1"
+            },
+            {
+              "length": 393.8,
+              "part": "leg_front_2"
+            },
+            {
+              "length": 341.2,
+              "part": "rail_end_1"
+            },
+            {
+              "length": 341.2,
+              "part": "rail_end_2"
+            },
+            {
+              "length": 341.2,
+              "part": "rail_mid"
+            }
+          ],
+          "n": 1,
+          "offcut": 1132.4,
+          "used": 4951.6
+        }
+      ],
+      "stock_length": 6096.0
+    }
+  ],
+  "unplaced": []
+}

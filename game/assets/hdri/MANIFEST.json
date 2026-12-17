@@ -1,0 +1,26 @@
+{
+ "assets": [
+  {
+   "authors": [
+    "Greg Zaal"
+   ],
+   "dimensions_mm": null,
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 1730433,
+     "file": "carpentry_shop_02_1k.hdr",
+     "sha256": "487b5290c8cbb208d7047532d2ff6210c38b32dfbf9a1d09a3836305919df931",
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/carpentry_shop_02_1k.hdr"
+    }
+   ],
+   "id": "carpentry_shop_02",
+   "kind": "hdri",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/carpentry_shop_02",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  }
+ ]
+}

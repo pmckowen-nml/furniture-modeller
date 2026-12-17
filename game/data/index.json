@@ -1,0 +1,27 @@
+{
+  "designs": [
+    {
+      "file": "bookcase.json",
+      "name": "Bookcase, 3/4 in plywood with a face frame",
+      "parts": 13,
+      "slug": "bookcase",
+      "steps": 10
+    },
+    {
+      "file": "lounge-chair.json",
+      "name": "Lounge chair, ash frame, webbing seat, foam cushion",
+      "parts": 16,
+      "slug": "lounge-chair",
+      "steps": 9
+    },
+    {
+      "file": "steel-bench.json",
+      "name": "Steel bench, welded 1 in tube frame with pine slats",
+      "parts": 13,
+      "slug": "steel-bench",
+      "steps": 8
+    }
+  ],
+  "export_format": "furniture-game/2",
+  "format": "furniture-game-index/1"
+}

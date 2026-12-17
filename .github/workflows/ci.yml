@@ -1,0 +1,59 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.10", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install
+        run: |
+          uv venv --python ${{ matrix.python }} .venv
+          uv pip install --python .venv -e . pytest
+      - name: Test
+        run: .venv/bin/pytest -q
+
+  game:
+    runs-on: ubuntu-latest
+    env:
+      GODOT_VERSION: "4.7.2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Install
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv -e . pytest
+      - name: Restore third-party assets (Poly Haven, CC0, sha256-checked)
+        run: .venv/bin/python game/tools/assets/restore.py
+      - name: Tests with assets present (none skipped)
+        run: .venv/bin/pytest -q -rs | tee pytest.log && ! grep -q SKIPPED pytest.log
+      - name: Asset lint
+        run: sh game/tools/ci.sh assets
+      - name: Bundled exports are current
+        run: sh game/tools/ci.sh bundle
+      - name: Godot (checked against the published SHA512-SUMS)
+        run: |
+          set -eu
+          base="https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable"
+          mkdir -p "$HOME/godot" && cd "$HOME/godot"
+          curl -fsSLO "$base/SHA512-SUMS.txt"
+          f="Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          curl -fsSLO "$base/$f"
+          grep " $f\$" SHA512-SUMS.txt | sha512sum -c -
+          unzip -oq "$f"
+          ln -sf "$HOME/godot/Godot_v${GODOT_VERSION}-stable_linux.x86_64" "$HOME/godot/godot"
+      - name: Headless smoke for each seed design
+        run: GODOT="$HOME/godot/godot" sh game/tools/ci.sh smoke
+      - name: A mutant export (one part removed) must fail the smoke
+        run: GODOT="$HOME/godot/godot" sh game/tools/ci.sh mutant

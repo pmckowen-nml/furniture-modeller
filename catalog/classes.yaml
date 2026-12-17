@@ -1,0 +1,12 @@
+# Per material class: saw kerf, end trim per stock end, waste factor for counted goods.
+# All values are defaults [G] (docs/PRIOR-ART.md: kerf is a per-tool parameter). Confirm with your own tools.
+# Millimetres.
+classes:
+  lumber:     {plan: 1d,    kerf: 3.2, end_trim: 12.0, waste: 0.0}   # 1/8 in blade [G]
+  tube:       {plan: 1d,    kerf: 2.0, end_trim: 6.0,  waste: 0.0}   # chop saw wheel [G]
+  webbing:    {plan: 1d,    kerf: 0.0, end_trim: 0.0,  waste: 0.0}
+  sheet:      {plan: 2d,    kerf: 3.2, end_trim: 0.0,  waste: 0.0}   # track or table saw [G]
+  foam:       {plan: 2d,    kerf: 2.0, end_trim: 0.0,  waste: 0.0}   # electric knife [G]
+  hardware:   {plan: count, kerf: 0.0, end_trim: 0.0,  waste: 0.10}  # 10 percent spare fasteners [G]
+  consumable: {plan: count, kerf: 0.0, end_trim: 0.0,  waste: 0.10}
+  finish:     {plan: count, kerf: 0.0, end_trim: 0.0,  waste: 0.15}  # [G]

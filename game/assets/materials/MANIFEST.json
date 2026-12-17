@@ -1,0 +1,343 @@
+{
+ "assets": [
+  {
+   "authors": [
+    "Jenelle van Heerden"
+   ],
+   "dimensions_mm": [
+    1000,
+    1000
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 592273,
+     "file": "albedo.jpg",
+     "sha256": "13fd87c8b0a5cc1d4e408fb75b3eb629417ea6b1aaf1672b5adf993640486673",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_diff_1k.jpg"
+    },
+    {
+     "bytes": 397524,
+     "file": "normal.jpg",
+     "sha256": "824898e187fb1d701b36a898ecd736a0464f49fa46233a35592e1ed9348e7fc4",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 797439,
+     "file": "roughness.jpg",
+     "sha256": "0857c5e1db0c265d1d04c9451041f55b78cc7613d44caf42c7c9cd449e72d835",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_rough_1k.jpg"
+    }
+   ],
+   "id": "ash_veneer",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/ash_veneer",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Charlotte Baglioni",
+    "Rico Cilliers"
+   ],
+   "dimensions_mm": [
+    740.0000095367432,
+    740.0000095367432
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 710600,
+     "file": "albedo.jpg",
+     "sha256": "afee7cfb2ec1716edc712f929cdb3d3dfbac5a0ba290e25943b4472a8144bbaf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_diff_1k.jpg"
+    },
+    {
+     "bytes": 443383,
+     "file": "normal.jpg",
+     "sha256": "91eb707d7b0dd44133502878f37ede93e6be23c2019e64df72dffe46f6985b3a",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 491513,
+     "file": "roughness.jpg",
+     "sha256": "6ecebef8ffde1833ee9656d3bf7cf863694ad99ac041cacf2fc5432b2f5383e1",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coated_pine/coated_pine_rough_1k.jpg"
+    }
+   ],
+   "id": "coated_pine",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/coated_pine",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Dimitrios Savva",
+    "Rico Cilliers"
+   ],
+   "dimensions_mm": [
+    3000,
+    3000.000238418579
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 118806,
+     "file": "albedo.jpg",
+     "sha256": "6e40c0fc908f4d66431836f5abe203f3a4eb064e88824378a91a46a26e2f464c",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_diff_1k.jpg"
+    },
+    {
+     "bytes": 110906,
+     "file": "normal.jpg",
+     "sha256": "523bd94a1be5dd2f11c2ae2b7d7c77445cf5bd9e41604db515a7c8364dcba067",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 181942,
+     "file": "roughness.jpg",
+     "sha256": "069efe4ca018e0ef61fd8cc9964395ba8272284ae239da68d7f87988e2e9f488",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_001/concrete_floor_worn_001_rough_1k.jpg"
+    }
+   ],
+   "id": "concrete_floor_worn_001",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Rico Cilliers",
+    "colormass"
+   ],
+   "dimensions_mm": [
+    263.6027473872483,
+    263.7999951839447
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 581360,
+     "file": "albedo.jpg",
+     "sha256": "0f1b790e4087223275aaa6fdffdd46a556a26d2af72cd811acf72ba9c21ec1f6",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg"
+    },
+    {
+     "bytes": 678670,
+     "file": "normal.jpg",
+     "sha256": "9b79709806511b62567fb007ff61009c3b194bb0d0821fbaee3faf1b2bff0318",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 865264,
+     "file": "roughness.jpg",
+     "sha256": "89bed18f5c3f03fc7b4c2382446891629716278e521e06e8b7f6c8f02dd22590",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_rough_1k.jpg"
+    }
+   ],
+   "id": "cotton_jersey",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/cotton_jersey",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Rico Cilliers",
+    "colormass"
+   ],
+   "dimensions_mm": [
+    268.7538661074732,
+    267.1999931335449
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 1062404,
+     "file": "albedo.jpg",
+     "sha256": "ef9ac1a0129b6d0f44b6d5beb68db7be7a0adf11e09fe52fd2cdc9370b27d4ba",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_diff_1k.jpg"
+    },
+    {
+     "bytes": 1030521,
+     "file": "normal.jpg",
+     "sha256": "6d5a6d23c880dbaae98477ed33dbd5d7c0eeda910a39319aec2d0014892974aa",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 923890,
+     "file": "roughness.jpg",
+     "sha256": "469ea3c219147ba83d7a650d7769cc43f25b5e3d8ea8ae4e5e89e7226a32658a",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hessian_230/hessian_230_rough_1k.jpg"
+    }
+   ],
+   "id": "hessian_230",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/hessian_230",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Jenelle van Heerden"
+   ],
+   "dimensions_mm": [
+    1830.0000429153442,
+    1830.0000429153442
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 641756,
+     "file": "albedo.jpg",
+     "sha256": "c14681f72f59f17bff568cae7a837641443b607b899f0c279cd64a5638f877a7",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_diff_1k.jpg"
+    },
+    {
+     "bytes": 484844,
+     "file": "normal.jpg",
+     "sha256": "1297acf7b4476d5ccd83cc8b27be96aa6110f7a9c3a40be0bd767bf81b17db01",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 865194,
+     "file": "roughness.jpg",
+     "sha256": "ca2af5649b628ef05f196793d68cdca874c12ceb6e9ae566976546d9dd5a2604",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_rough_1k.jpg"
+    }
+   ],
+   "id": "oak_veneer_01",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/oak_veneer_01",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Amal Kumar"
+   ],
+   "dimensions_mm": [
+    2000,
+    2000
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 686726,
+     "file": "albedo.jpg",
+     "sha256": "440310f05af089f2c93353167573403cbc3f805948203237b5d26431eeb9e19c",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_diff_1k.jpg"
+    },
+    {
+     "bytes": 900461,
+     "file": "normal.jpg",
+     "sha256": "8eb01647d126eb5341e2c325821ad48c8ca11349dbef53447c95422c5d91cc9d",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 354762,
+     "file": "roughness.jpg",
+     "sha256": "e0564c297b22ab1cf4ef02a82157b84ce3b92eb4fd49d9c64b7256a8b300af82",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_rough_1k.jpg"
+    }
+   ],
+   "id": "painted_plaster_wall",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/painted_plaster_wall",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Rico Cilliers",
+    "colormass"
+   ],
+   "dimensions_mm": [
+    270.7081392676629,
+    271.29998803138733
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 835801,
+     "file": "albedo.jpg",
+     "sha256": "04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg"
+    },
+    {
+     "bytes": 916843,
+     "file": "normal.jpg",
+     "sha256": "e2402166d1a489f7414814e69e1836ab672aa24e30bec2d41fea356f81687e53",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 1083725,
+     "file": "roughness.jpg",
+     "sha256": "734ad6718841a6e296aacaa6e9ee2e1686eed5f62bb8d71c915c5605e162bcb4",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_rough_1k.jpg"
+    }
+   ],
+   "id": "rough_linen",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/rough_linen",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  },
+  {
+   "authors": [
+    "Rico Cilliers",
+    "colormass"
+   ],
+   "dimensions_mm": [
+    314.78237097288206,
+    390.10000228881836
+   ],
+   "fetched": "2026-12-03",
+   "files": [
+    {
+     "bytes": 1284379,
+     "file": "albedo.jpg",
+     "sha256": "fee39653b3c78efe89636508f2c10ceb38ecb10c0d735ae8dd4e9935cf26540e",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_diff_1k.jpg"
+    },
+    {
+     "bytes": 1266355,
+     "file": "normal.jpg",
+     "sha256": "2cc13a2be4d0bb942a59a86d613665c0d24ff201560daa4d841cee597af0c752",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_nor_gl_1k.jpg"
+    },
+    {
+     "bytes": 1272361,
+     "file": "roughness.jpg",
+     "sha256": "f09f24bd26378b03bb798d4b75010ac8cc0fd1e4b858959e97e6d8d74fa3f6d8",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wool_boucle/wool_boucle_rough_1k.jpg"
+    }
+   ],
+   "id": "wool_boucle",
+   "kind": "texture",
+   "license": "CC0-1.0",
+   "page_url": "https://polyhaven.com/a/wool_boucle",
+   "polycount": null,
+   "resolution": "1k",
+   "source": "Poly Haven"
+  }
+ ]
+}

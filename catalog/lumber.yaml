@@ -1,0 +1,9 @@
+# Dimensional boards, tube and webbing, bought in fixed lengths. section is [thickness, width] actual, mm.
+# Actual sizes follow the US softwood standard (PS 20) [G]. Prices are placeholders until real suppliers are named.
+stock:
+  - {sku: poplar-1x2-8ft, class: lumber, name: "Poplar 1x2 x 8 ft",  nominal: 1x2, section: [19.05, 38.1], length: 2438.4, unit: ea, price: 9.50}
+  - {sku: ash-2x2-8ft,    class: lumber, name: "Ash 2x2 x 8 ft",     nominal: 2x2, section: [38.1, 38.1],  length: 2438.4, unit: ea, price: 24.00}
+  - {sku: ash-1x4-8ft,    class: lumber, name: "Ash 1x4 x 8 ft",     nominal: 1x4, section: [19.05, 88.9], length: 2438.4, unit: ea, price: 28.00}
+  - {sku: pine-2x4-8ft,   class: lumber, name: "Pine 2x4 x 8 ft",    nominal: 2x4, section: [38.1, 88.9],  length: 2438.4, unit: ea, price: 5.50}
+  - {sku: tube-sq-1x1-14ga-20ft, class: tube, name: "Steel square tube 1x1 in, 14 ga, 20 ft", section: [25.4, 25.4], wall: 2.1, length: 6096.0, unit: ea, price: 62.00}
+  - {sku: webbing-jute-2in-30yd, class: webbing, name: "Jute webbing 2 in, 30 yd roll", section: [3.0, 50.8], length: 27432.0, unit: ea, price: 38.00}

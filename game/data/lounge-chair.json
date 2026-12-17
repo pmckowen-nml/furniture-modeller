@@ -1,0 +1,1700 @@
+{
+  "bbox_mm": {
+    "max": [
+      711.2,
+      762.0,
+      812.8
+    ],
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size": [
+      711.2,
+      762.0,
+      812.8
+    ]
+  },
+  "cover": {
+    "panels": [],
+    "seams": []
+  },
+  "cut_plans": {
+    "plans": [
+      {
+        "end_trim": 12.0,
+        "kerf": 3.2,
+        "kind": "1d",
+        "sku": "ash-1x4-8ft",
+        "stock": [
+          {
+            "cuts": [
+              {
+                "length": 686.0,
+                "part": "rail_side_1"
+              },
+              {
+                "length": 686.0,
+                "part": "rail_side_2"
+              },
+              {
+                "length": 635.1999999999999,
+                "part": "rail_back_1"
+              }
+            ],
+            "n": 1,
+            "offcut": 400.8,
+            "used": 2013.6
+          },
+          {
+            "cuts": [
+              {
+                "length": 635.1999999999999,
+                "part": "rail_back_2"
+              },
+              {
+                "length": 635.1999999999999,
+                "part": "rail_front"
+              },
+              {
+                "length": 635.1999999999999,
+                "part": "rail_rear"
+              }
+            ],
+            "n": 2,
+            "offcut": 502.4,
+            "used": 1912.0
+          }
+        ],
+        "stock_length": 2438.4
+      },
+      {
+        "end_trim": 12.0,
+        "kerf": 3.2,
+        "kind": "1d",
+        "sku": "ash-2x2-8ft",
+        "stock": [
+          {
+            "cuts": [
+              {
+                "length": 812.8,
+                "part": "post_back_1"
+              },
+              {
+                "length": 812.8,
+                "part": "post_back_2"
+              },
+              {
+                "length": 406.4,
+                "part": "leg_front_1"
+              }
+            ],
+            "n": 1,
+            "offcut": 376.0,
+            "used": 2038.4
+          },
+          {
+            "cuts": [
+              {
+                "length": 406.4,
+                "part": "leg_front_2"
+              }
+            ],
+            "n": 2,
+            "offcut": 2008.0,
+            "used": 406.4
+          }
+        ],
+        "stock_length": 2438.4
+      },
+      {
+        "kerf": 2.0,
+        "kind": "2d",
+        "sheet": [
+          1828.8,
+          1219.2
+        ],
+        "sku": "foam-hd-4in-48x72",
+        "stock": [
+          {
+            "n": 1,
+            "offcut_area": 1714764.16,
+            "placements": [
+              {
+                "h": 711.1999999999999,
+                "part": "cushion",
+                "rotated": false,
+                "w": 724.0,
+                "x": 0.0,
+                "y": 0.0
+              }
+            ],
+            "used_area": 514908.8
+          }
+        ]
+      },
+      {
+        "end_trim": 0.0,
+        "kerf": 0.0,
+        "kind": "1d",
+        "sku": "webbing-jute-2in-30yd",
+        "stock": [
+          {
+            "cuts": [
+              {
+                "length": 762.0,
+                "part": "webbing_1"
+              },
+              {
+                "length": 762.0,
+                "part": "webbing_2"
+              },
+              {
+                "length": 762.0,
+                "part": "webbing_3"
+              },
+              {
+                "length": 762.0,
+                "part": "webbing_4"
+              },
+              {
+                "length": 762.0,
+                "part": "webbing_5"
+              }
+            ],
+            "n": 1,
+            "offcut": 23622.0,
+            "used": 3810.0
+          }
+        ],
+        "stock_length": 27432.0
+      }
+    ],
+    "unplaced": []
+  },
+  "finish": [
+    {
+      "coats": [
+        {
+          "n": 2,
+          "product": "danish-oil"
+        }
+      ],
+      "parts": [
+        "leg_front_1",
+        "leg_front_2",
+        "post_back_1",
+        "post_back_2",
+        "rail_side_1",
+        "rail_side_2",
+        "rail_front",
+        "rail_rear",
+        "rail_back_1",
+        "rail_back_2"
+      ],
+      "sand": [
+        120,
+        180
+      ]
+    }
+  ],
+  "format": "furniture-game/2",
+  "joints": [
+    {
+      "a": [
+        "rail_side_1",
+        "rail_side_2",
+        "rail_front",
+        "rail_rear"
+      ],
+      "b": [
+        "leg_front_1",
+        "leg_front_2",
+        "post_back_1",
+        "post_back_2"
+      ],
+      "consumables": {
+        "fasteners": {
+          "qty": 2.0,
+          "sku": "dowel-3-8x2"
+        },
+        "glue": false
+      },
+      "n": 1,
+      "pairs": [
+        {
+          "a": "rail_front",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "leg_front_1",
+          "contact_pos_mm": [
+            38.0,
+            0.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "rail_front",
+          "mover": "leg_front_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_front",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "leg_front_2",
+          "contact_pos_mm": [
+            673.2,
+            0.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "rail_front",
+          "mover": "leg_front_2",
+          "mover_to_pos_mm": [
+            673.2,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_rear",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "post_back_1",
+          "contact_pos_mm": [
+            38.0,
+            743.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "post_back_1",
+          "mover_to_pos_mm": [
+            0.0,
+            724.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_rear",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "post_back_2",
+          "contact_pos_mm": [
+            673.2,
+            743.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "post_back_2",
+          "mover_to_pos_mm": [
+            673.2,
+            724.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_side_1",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "leg_front_1",
+          "contact_pos_mm": [
+            0.0,
+            38.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            19.0,
+            0.0,
+            89.0
+          ],
+          "fixed": "rail_side_1",
+          "mover": "leg_front_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_side_1",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "post_back_1",
+          "contact_pos_mm": [
+            0.0,
+            724.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            19.0,
+            0.0,
+            89.0
+          ],
+          "fixed": "rail_side_1",
+          "mover": "post_back_1",
+          "mover_to_pos_mm": [
+            0.0,
+            724.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_side_2",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "leg_front_2",
+          "contact_pos_mm": [
+            692.2,
+            38.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            19.0,
+            0.0,
+            89.0
+          ],
+          "fixed": "rail_side_2",
+          "mover": "leg_front_2",
+          "mover_to_pos_mm": [
+            673.2,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_side_2",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "post_back_2",
+          "contact_pos_mm": [
+            692.2,
+            724.0,
+            317.4
+          ],
+          "contact_size_mm": [
+            19.0,
+            0.0,
+            89.0
+          ],
+          "fixed": "rail_side_2",
+          "mover": "post_back_2",
+          "mover_to_pos_mm": [
+            673.2,
+            724.0,
+            0.0
+          ]
+        }
+      ],
+      "step": "join-01-dowel",
+      "type": "dowel"
+    },
+    {
+      "a": [
+        "rail_back_1",
+        "rail_back_2"
+      ],
+      "b": [
+        "post_back_1",
+        "post_back_2"
+      ],
+      "consumables": {
+        "fasteners": {
+          "qty": 2.0,
+          "sku": "dowel-3-8x2"
+        },
+        "glue": false
+      },
+      "n": 2,
+      "pairs": [
+        {
+          "a": "rail_back_1",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "post_back_1",
+          "contact_pos_mm": [
+            38.0,
+            724.0,
+            536.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "post_back_1",
+          "mover": "rail_back_1",
+          "mover_to_pos_mm": [
+            38.0,
+            724.0,
+            536.4
+          ]
+        },
+        {
+          "a": "rail_back_1",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "post_back_2",
+          "contact_pos_mm": [
+            673.2,
+            724.0,
+            536.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "post_back_2",
+          "mover": "rail_back_1",
+          "mover_to_pos_mm": [
+            38.0,
+            724.0,
+            536.4
+          ]
+        },
+        {
+          "a": "rail_back_2",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "post_back_1",
+          "contact_pos_mm": [
+            38.0,
+            724.0,
+            716.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "post_back_1",
+          "mover": "rail_back_2",
+          "mover_to_pos_mm": [
+            38.0,
+            724.0,
+            716.4
+          ]
+        },
+        {
+          "a": "rail_back_2",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "post_back_2",
+          "contact_pos_mm": [
+            673.2,
+            724.0,
+            716.4
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            89.0
+          ],
+          "fixed": "post_back_2",
+          "mover": "rail_back_2",
+          "mover_to_pos_mm": [
+            38.0,
+            724.0,
+            716.4
+          ]
+        }
+      ],
+      "step": "join-02-dowel",
+      "type": "dowel"
+    },
+    {
+      "a": [
+        "webbing_1",
+        "webbing_2",
+        "webbing_3",
+        "webbing_4",
+        "webbing_5"
+      ],
+      "b": [
+        "rail_front",
+        "rail_rear"
+      ],
+      "consumables": {
+        "fasteners": {
+          "qty": 4.0,
+          "sku": "staple-3-8-crown"
+        },
+        "glue": false
+      },
+      "n": 3,
+      "pairs": [
+        {
+          "a": "webbing_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_front",
+          "contact_pos_mm": [
+            100.0,
+            0.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_front",
+          "mover": "webbing_1",
+          "mover_to_pos_mm": [
+            100.0,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_rear",
+          "contact_pos_mm": [
+            100.0,
+            743.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "webbing_1",
+          "mover_to_pos_mm": [
+            100.0,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_front",
+          "contact_pos_mm": [
+            215.1,
+            0.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_front",
+          "mover": "webbing_2",
+          "mover_to_pos_mm": [
+            215.1,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_rear",
+          "contact_pos_mm": [
+            215.1,
+            743.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "webbing_2",
+          "mover_to_pos_mm": [
+            215.1,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_3",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_front",
+          "contact_pos_mm": [
+            330.2,
+            0.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_front",
+          "mover": "webbing_3",
+          "mover_to_pos_mm": [
+            330.2,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_3",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_rear",
+          "contact_pos_mm": [
+            330.2,
+            743.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "webbing_3",
+          "mover_to_pos_mm": [
+            330.2,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_4",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_front",
+          "contact_pos_mm": [
+            445.3,
+            0.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_front",
+          "mover": "webbing_4",
+          "mover_to_pos_mm": [
+            445.3,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_4",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_rear",
+          "contact_pos_mm": [
+            445.3,
+            743.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "webbing_4",
+          "mover_to_pos_mm": [
+            445.3,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_5",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_front",
+          "contact_pos_mm": [
+            560.4,
+            0.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_front",
+          "mover": "webbing_5",
+          "mover_to_pos_mm": [
+            560.4,
+            0.0,
+            406.4
+          ]
+        },
+        {
+          "a": "webbing_5",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_rear",
+          "contact_pos_mm": [
+            560.4,
+            743.0,
+            406.4
+          ],
+          "contact_size_mm": [
+            50.8,
+            19.0,
+            0.0
+          ],
+          "fixed": "rail_rear",
+          "mover": "webbing_5",
+          "mover_to_pos_mm": [
+            560.4,
+            0.0,
+            406.4
+          ]
+        }
+      ],
+      "step": "install-suspension",
+      "type": "butt"
+    }
+  ],
+  "layers": [
+    "frame",
+    "joints",
+    "panels",
+    "suspension",
+    "padding",
+    "upholstery",
+    "hardware",
+    "finish"
+  ],
+  "name": "Lounge chair, ash frame, webbing seat, foam cushion",
+  "overall_mm": [
+    711.1999999999999,
+    762.0,
+    812.8
+  ],
+  "parts": [
+    {
+      "appear_step": 5,
+      "base": "leg_front",
+      "class": "lumber",
+      "cut_length_mm": 406.4,
+      "cut_ref": {
+        "sku": "ash-2x2-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "leg_front_1",
+      "layer": "frame",
+      "material": "ash_2x2",
+      "pos_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        38.0,
+        38.0,
+        406.4
+      ],
+      "stock_sku": "ash-2x2-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "leg_front",
+      "class": "lumber",
+      "cut_length_mm": 406.4,
+      "cut_ref": {
+        "sku": "ash-2x2-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "leg_front_2",
+      "layer": "frame",
+      "material": "ash_2x2",
+      "pos_mm": [
+        673.2,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        38.0,
+        38.0,
+        406.4
+      ],
+      "stock_sku": "ash-2x2-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "post_back",
+      "class": "lumber",
+      "cut_length_mm": 812.8,
+      "cut_ref": {
+        "sku": "ash-2x2-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "post_back_1",
+      "layer": "frame",
+      "material": "ash_2x2",
+      "pos_mm": [
+        0.0,
+        724.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        38.0,
+        38.0,
+        812.8
+      ],
+      "stock_sku": "ash-2x2-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "post_back",
+      "class": "lumber",
+      "cut_length_mm": 812.8,
+      "cut_ref": {
+        "sku": "ash-2x2-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "post_back_2",
+      "layer": "frame",
+      "material": "ash_2x2",
+      "pos_mm": [
+        673.2,
+        724.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        38.0,
+        38.0,
+        812.8
+      ],
+      "stock_sku": "ash-2x2-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "rail_side",
+      "class": "lumber",
+      "cut_length_mm": 686.0,
+      "cut_ref": {
+        "sku": "ash-1x4-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_side_1",
+      "layer": "frame",
+      "material": "ash_1x4",
+      "pos_mm": [
+        0.0,
+        38.0,
+        317.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        19.0,
+        686.0,
+        89.0
+      ],
+      "stock_sku": "ash-1x4-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "rail_side",
+      "class": "lumber",
+      "cut_length_mm": 686.0,
+      "cut_ref": {
+        "sku": "ash-1x4-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_side_2",
+      "layer": "frame",
+      "material": "ash_1x4",
+      "pos_mm": [
+        692.2,
+        38.0,
+        317.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        19.0,
+        686.0,
+        89.0
+      ],
+      "stock_sku": "ash-1x4-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "rail_front",
+      "class": "lumber",
+      "cut_length_mm": 635.2,
+      "cut_ref": {
+        "sku": "ash-1x4-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "rail_front",
+      "layer": "frame",
+      "material": "ash_1x4",
+      "pos_mm": [
+        38.0,
+        0.0,
+        317.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        635.2,
+        19.0,
+        89.0
+      ],
+      "stock_sku": "ash-1x4-8ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "rail_rear",
+      "class": "lumber",
+      "cut_length_mm": 635.2,
+      "cut_ref": {
+        "sku": "ash-1x4-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "rail_rear",
+      "layer": "frame",
+      "material": "ash_1x4",
+      "pos_mm": [
+        38.0,
+        743.0,
+        317.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        635.2,
+        19.0,
+        89.0
+      ],
+      "stock_sku": "ash-1x4-8ft"
+    },
+    {
+      "appear_step": 6,
+      "base": "rail_back",
+      "class": "lumber",
+      "cut_length_mm": 635.2,
+      "cut_ref": {
+        "sku": "ash-1x4-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_back_1",
+      "layer": "frame",
+      "material": "ash_1x4",
+      "pos_mm": [
+        38.0,
+        724.0,
+        536.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        635.2,
+        19.0,
+        89.0
+      ],
+      "stock_sku": "ash-1x4-8ft"
+    },
+    {
+      "appear_step": 6,
+      "base": "rail_back",
+      "class": "lumber",
+      "cut_length_mm": 635.2,
+      "cut_ref": {
+        "sku": "ash-1x4-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "rail_back_2",
+      "layer": "frame",
+      "material": "ash_1x4",
+      "pos_mm": [
+        38.0,
+        724.0,
+        716.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        635.2,
+        19.0,
+        89.0
+      ],
+      "stock_sku": "ash-1x4-8ft"
+    },
+    {
+      "appear_step": 8,
+      "base": "webbing",
+      "class": "webbing",
+      "cut_length_mm": 762.0,
+      "cut_ref": {
+        "sku": "webbing-jute-2in-30yd",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "webbing_1",
+      "layer": "suspension",
+      "material": "webbing_2in",
+      "pos_mm": [
+        100.0,
+        0.0,
+        406.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        50.8,
+        762.0,
+        3.0
+      ],
+      "stock_sku": "webbing-jute-2in-30yd"
+    },
+    {
+      "appear_step": 8,
+      "base": "webbing",
+      "class": "webbing",
+      "cut_length_mm": 762.0,
+      "cut_ref": {
+        "sku": "webbing-jute-2in-30yd",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "webbing_2",
+      "layer": "suspension",
+      "material": "webbing_2in",
+      "pos_mm": [
+        215.1,
+        0.0,
+        406.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        50.8,
+        762.0,
+        3.0
+      ],
+      "stock_sku": "webbing-jute-2in-30yd"
+    },
+    {
+      "appear_step": 8,
+      "base": "webbing",
+      "class": "webbing",
+      "cut_length_mm": 762.0,
+      "cut_ref": {
+        "sku": "webbing-jute-2in-30yd",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "webbing_3",
+      "layer": "suspension",
+      "material": "webbing_2in",
+      "pos_mm": [
+        330.2,
+        0.0,
+        406.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        50.8,
+        762.0,
+        3.0
+      ],
+      "stock_sku": "webbing-jute-2in-30yd"
+    },
+    {
+      "appear_step": 8,
+      "base": "webbing",
+      "class": "webbing",
+      "cut_length_mm": 762.0,
+      "cut_ref": {
+        "sku": "webbing-jute-2in-30yd",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "webbing_4",
+      "layer": "suspension",
+      "material": "webbing_2in",
+      "pos_mm": [
+        445.3,
+        0.0,
+        406.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        50.8,
+        762.0,
+        3.0
+      ],
+      "stock_sku": "webbing-jute-2in-30yd"
+    },
+    {
+      "appear_step": 8,
+      "base": "webbing",
+      "class": "webbing",
+      "cut_length_mm": 762.0,
+      "cut_ref": {
+        "sku": "webbing-jute-2in-30yd",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "webbing_5",
+      "layer": "suspension",
+      "material": "webbing_2in",
+      "pos_mm": [
+        560.4,
+        0.0,
+        406.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        50.8,
+        762.0,
+        3.0
+      ],
+      "stock_sku": "webbing-jute-2in-30yd"
+    },
+    {
+      "appear_step": 9,
+      "base": "cushion",
+      "class": "foam",
+      "cut_length_mm": 724.0,
+      "cut_ref": {
+        "sku": "foam-hd-4in-48x72",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "cushion",
+      "layer": "padding",
+      "material": "foam_4in",
+      "pos_mm": [
+        0.0,
+        0.0,
+        409.4
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        711.2,
+        724.0,
+        101.6
+      ],
+      "stock_sku": "foam-hd-4in-48x72"
+    }
+  ],
+  "slug": "lounge-chair",
+  "steps": [
+    {
+      "depends_on": [],
+      "est_minutes": 28,
+      "id": "cut-ash_1x4",
+      "joints": [],
+      "kind": "cut",
+      "n": 1,
+      "parts": [
+        "rail_back_1",
+        "rail_back_2",
+        "rail_front",
+        "rail_rear",
+        "rail_side_1",
+        "rail_side_2"
+      ],
+      "station": "mitre-saw",
+      "title": "Cut ash_1x4",
+      "tool": "tape measure",
+      "tools": [
+        "tape measure",
+        "mitre saw"
+      ],
+      "trade": "wood",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [],
+      "est_minutes": 22,
+      "id": "cut-ash_2x2",
+      "joints": [],
+      "kind": "cut",
+      "n": 2,
+      "parts": [
+        "leg_front_1",
+        "leg_front_2",
+        "post_back_1",
+        "post_back_2"
+      ],
+      "station": "mitre-saw",
+      "title": "Cut ash_2x2",
+      "tool": "tape measure",
+      "tools": [
+        "tape measure",
+        "mitre saw"
+      ],
+      "trade": "wood",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [],
+      "est_minutes": 13,
+      "id": "cut-foam_4in",
+      "joints": [],
+      "kind": "cut",
+      "n": 3,
+      "parts": [
+        "cushion"
+      ],
+      "station": "foam-cutter",
+      "title": "Cut foam_4in",
+      "tool": "electric knife",
+      "tools": [
+        "electric knife"
+      ],
+      "trade": "cushion",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [],
+      "est_minutes": 25,
+      "id": "cut-webbing_2in",
+      "joints": [],
+      "kind": "cut",
+      "n": 4,
+      "parts": [
+        "webbing_1",
+        "webbing_2",
+        "webbing_3",
+        "webbing_4",
+        "webbing_5"
+      ],
+      "station": "fabric-table",
+      "title": "Cut webbing_2in",
+      "tool": "scissors",
+      "tools": [
+        "scissors"
+      ],
+      "trade": "upholstery",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [
+        "cut-ash_1x4",
+        "cut-ash_2x2"
+      ],
+      "est_minutes": 21,
+      "id": "join-01-dowel",
+      "joints": [
+        1
+      ],
+      "kind": "join",
+      "n": 5,
+      "parts": [
+        "leg_front_1",
+        "leg_front_2",
+        "post_back_1",
+        "post_back_2",
+        "rail_front",
+        "rail_rear",
+        "rail_side_1",
+        "rail_side_2"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: dowel",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 8
+    },
+    {
+      "depends_on": [
+        "cut-ash_1x4",
+        "cut-ash_2x2"
+      ],
+      "est_minutes": 13,
+      "id": "join-02-dowel",
+      "joints": [
+        2
+      ],
+      "kind": "join",
+      "n": 6,
+      "parts": [
+        "post_back_1",
+        "post_back_2",
+        "rail_back_1",
+        "rail_back_2"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: dowel",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 10
+    },
+    {
+      "depends_on": [
+        "cut-ash_1x4",
+        "cut-ash_2x2",
+        "join-01-dowel",
+        "join-02-dowel"
+      ],
+      "est_minutes": 60,
+      "id": "finish-01",
+      "joints": [],
+      "kind": "finish",
+      "n": 7,
+      "parts": [
+        "leg_front_1",
+        "leg_front_2",
+        "post_back_1",
+        "post_back_2",
+        "rail_back_1",
+        "rail_back_2",
+        "rail_front",
+        "rail_rear",
+        "rail_side_1",
+        "rail_side_2"
+      ],
+      "station": "finish-booth",
+      "title": "Sand and finish 10 parts",
+      "tool": null,
+      "tools": [],
+      "trade": "finish",
+      "visible_parts": 10
+    },
+    {
+      "depends_on": [
+        "cut-ash_1x4",
+        "cut-webbing_2in",
+        "finish-01"
+      ],
+      "est_minutes": 31,
+      "id": "install-suspension",
+      "joints": [
+        3
+      ],
+      "kind": "install",
+      "n": 8,
+      "parts": [
+        "rail_front",
+        "rail_rear",
+        "webbing_1",
+        "webbing_2",
+        "webbing_3",
+        "webbing_4",
+        "webbing_5"
+      ],
+      "station": "assembly-bench",
+      "title": "Install suspension",
+      "tool": null,
+      "tools": [],
+      "trade": "upholstery",
+      "visible_parts": 15
+    },
+    {
+      "depends_on": [
+        "cut-foam_4in",
+        "install-suspension"
+      ],
+      "est_minutes": 13,
+      "id": "install-padding",
+      "joints": [],
+      "kind": "install",
+      "n": 9,
+      "parts": [
+        "cushion"
+      ],
+      "station": "assembly-bench",
+      "title": "Install padding",
+      "tool": null,
+      "tools": [],
+      "trade": "cushion",
+      "visible_parts": 16
+    }
+  ],
+  "stock": [
+    {
+      "class": "lumber",
+      "length": 2438.4,
+      "name": "Ash 1x4 x 8 ft",
+      "nominal": "1x4",
+      "price": 28.0,
+      "section": [
+        19.05,
+        88.9
+      ],
+      "sku": "ash-1x4-8ft",
+      "unit": "ea"
+    },
+    {
+      "class": "lumber",
+      "length": 2438.4,
+      "name": "Ash 2x2 x 8 ft",
+      "nominal": "2x2",
+      "price": 24.0,
+      "section": [
+        38.1,
+        38.1
+      ],
+      "sku": "ash-2x2-8ft",
+      "unit": "ea"
+    },
+    {
+      "class": "foam",
+      "name": "HD foam slab 4 in, 48x72 in",
+      "price": 140.0,
+      "size": [
+        1219.2,
+        1828.8
+      ],
+      "sku": "foam-hd-4in-48x72",
+      "thickness": 101.6,
+      "unit": "ea"
+    },
+    {
+      "class": "webbing",
+      "length": 27432.0,
+      "name": "Jute webbing 2 in, 30 yd roll",
+      "price": 38.0,
+      "section": [
+        3.0,
+        50.8
+      ],
+      "sku": "webbing-jute-2in-30yd",
+      "unit": "ea"
+    },
+    {
+      "class": "hardware",
+      "name": "Fluted dowel pins 3/8 x 2 in",
+      "pack": 100,
+      "price": 9.0,
+      "sku": "dowel-3-8x2",
+      "unit": "pack"
+    },
+    {
+      "class": "hardware",
+      "name": "Staples 3/8 in crown",
+      "pack": 1000,
+      "price": 6.0,
+      "sku": "staple-3-8-crown",
+      "unit": "pack"
+    },
+    {
+      "class": "finish",
+      "coverage_m2": 10.0,
+      "name": "Danish oil, quart",
+      "price": 22.0,
+      "sku": "danish-oil",
+      "unit": "qt"
+    }
+  ],
+  "welds": []
+}

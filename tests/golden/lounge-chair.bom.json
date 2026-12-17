@@ -1,0 +1,96 @@
+{
+  "lines": [
+    {
+      "class": "lumber",
+      "cost": 56.0,
+      "measure": "length_mm",
+      "name": "Ash 1x4 x 8 ft",
+      "needed": 3912.8,
+      "purchased": 4876.8,
+      "sku": "ash-1x4-8ft",
+      "source": "cutplan",
+      "to_buy": 2,
+      "unit": "ea",
+      "waste": 0.1977
+    },
+    {
+      "class": "lumber",
+      "cost": 48.0,
+      "measure": "length_mm",
+      "name": "Ash 2x2 x 8 ft",
+      "needed": 2438.4,
+      "purchased": 4876.8,
+      "sku": "ash-2x2-8ft",
+      "source": "cutplan",
+      "to_buy": 2,
+      "unit": "ea",
+      "waste": 0.5
+    },
+    {
+      "class": "finish",
+      "cost": 22.0,
+      "measure": "m2_coats",
+      "name": "Danish oil, quart",
+      "needed": 2.495,
+      "purchased": 10.0,
+      "sku": "danish-oil",
+      "source": "finish",
+      "to_buy": 1,
+      "unit": "qt",
+      "waste": 0.7505
+    },
+    {
+      "class": "hardware",
+      "cost": 9.0,
+      "measure": "count",
+      "name": "Fluted dowel pins 3/8 x 2 in",
+      "needed": 24,
+      "purchased": 100,
+      "sku": "dowel-3-8x2",
+      "source": "joints",
+      "to_buy": 1,
+      "unit": "pack",
+      "waste": 0.76
+    },
+    {
+      "class": "foam",
+      "cost": 140.0,
+      "measure": "area_mm2",
+      "name": "HD foam slab 4 in, 48x72 in",
+      "needed": 514908.8,
+      "purchased": 2229672.96,
+      "sku": "foam-hd-4in-48x72",
+      "source": "cutplan",
+      "to_buy": 1,
+      "unit": "ea",
+      "waste": 0.7691
+    },
+    {
+      "class": "hardware",
+      "cost": 6.0,
+      "measure": "count",
+      "name": "Staples 3/8 in crown",
+      "needed": 40,
+      "purchased": 1000,
+      "sku": "staple-3-8-crown",
+      "source": "joints",
+      "to_buy": 1,
+      "unit": "pack",
+      "waste": 0.96
+    },
+    {
+      "class": "webbing",
+      "cost": 38.0,
+      "measure": "length_mm",
+      "name": "Jute webbing 2 in, 30 yd roll",
+      "needed": 3810.0,
+      "purchased": 27432.0,
+      "sku": "webbing-jute-2in-30yd",
+      "source": "cutplan",
+      "to_buy": 1,
+      "unit": "ea",
+      "waste": 0.8611
+    }
+  ],
+  "total_cost": 319.0
+}

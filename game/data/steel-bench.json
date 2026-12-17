@@ -1,0 +1,1618 @@
+{
+  "bbox_mm": {
+    "max": [
+      1168.4,
+      392.0,
+      457.2
+    ],
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size": [
+      1168.4,
+      392.0,
+      457.2
+    ]
+  },
+  "cover": {
+    "panels": [],
+    "seams": []
+  },
+  "cut_plans": {
+    "plans": [
+      {
+        "end_trim": 12.0,
+        "kerf": 3.2,
+        "kind": "1d",
+        "sku": "pine-2x4-8ft",
+        "stock": [
+          {
+            "cuts": [
+              {
+                "length": 1168.3999999999999,
+                "part": "slat_1"
+              },
+              {
+                "length": 1168.3999999999999,
+                "part": "slat_2"
+              }
+            ],
+            "n": 1,
+            "offcut": 74.4,
+            "used": 2340.0
+          },
+          {
+            "cuts": [
+              {
+                "length": 1168.3999999999999,
+                "part": "slat_3"
+              },
+              {
+                "length": 1168.3999999999999,
+                "part": "slat_4"
+              }
+            ],
+            "n": 2,
+            "offcut": 74.4,
+            "used": 2340.0
+          }
+        ],
+        "stock_length": 2438.4
+      },
+      {
+        "end_trim": 6.0,
+        "kerf": 2.0,
+        "kind": "1d",
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock": [
+          {
+            "cuts": [
+              {
+                "length": 1168.3999999999999,
+                "part": "rail_long_1"
+              },
+              {
+                "length": 1168.3999999999999,
+                "part": "rail_long_2"
+              },
+              {
+                "length": 393.8,
+                "part": "leg_back_1"
+              },
+              {
+                "length": 393.8,
+                "part": "leg_back_2"
+              },
+              {
+                "length": 393.8,
+                "part": "leg_front_1"
+              },
+              {
+                "length": 393.8,
+                "part": "leg_front_2"
+              },
+              {
+                "length": 341.2,
+                "part": "rail_end_1"
+              },
+              {
+                "length": 341.2,
+                "part": "rail_end_2"
+              },
+              {
+                "length": 341.2,
+                "part": "rail_mid"
+              }
+            ],
+            "n": 1,
+            "offcut": 1132.4,
+            "used": 4951.6
+          }
+        ],
+        "stock_length": 6096.0
+      }
+    ],
+    "unplaced": []
+  },
+  "finish": [
+    {
+      "coats": [
+        {
+          "n": 2,
+          "product": "enamel-satin-black"
+        }
+      ],
+      "parts": [
+        "leg_front_1",
+        "leg_front_2",
+        "leg_back_1",
+        "leg_back_2",
+        "rail_long_1",
+        "rail_long_2",
+        "rail_end_1",
+        "rail_end_2",
+        "rail_mid"
+      ],
+      "sand": [
+        80
+      ]
+    },
+    {
+      "coats": [
+        {
+          "n": 2,
+          "product": "danish-oil"
+        }
+      ],
+      "parts": [
+        "slat_1",
+        "slat_2",
+        "slat_3",
+        "slat_4"
+      ],
+      "sand": [
+        120,
+        180
+      ]
+    }
+  ],
+  "format": "furniture-game/2",
+  "joints": [
+    {
+      "a": [
+        "leg_front_1",
+        "leg_front_2",
+        "leg_back_1",
+        "leg_back_2"
+      ],
+      "b": [
+        "rail_long_1",
+        "rail_long_2"
+      ],
+      "consumables": {
+        "glue": false,
+        "weld_length_mm": 406.4
+      },
+      "n": 1,
+      "pairs": [
+        {
+          "a": "leg_back_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_long_2",
+          "contact_pos_mm": [
+            0.0,
+            366.6,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            25.4,
+            0.0
+          ],
+          "fixed": "leg_back_1",
+          "mover": "rail_long_2",
+          "mover_to_pos_mm": [
+            0.0,
+            366.6,
+            393.8
+          ]
+        },
+        {
+          "a": "leg_back_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_long_2",
+          "contact_pos_mm": [
+            1143.0,
+            366.6,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            25.4,
+            0.0
+          ],
+          "fixed": "leg_back_2",
+          "mover": "rail_long_2",
+          "mover_to_pos_mm": [
+            0.0,
+            366.6,
+            393.8
+          ]
+        },
+        {
+          "a": "leg_front_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_long_1",
+          "contact_pos_mm": [
+            0.0,
+            0.0,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            25.4,
+            0.0
+          ],
+          "fixed": "leg_front_1",
+          "mover": "rail_long_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            393.8
+          ]
+        },
+        {
+          "a": "leg_front_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_long_1",
+          "contact_pos_mm": [
+            1143.0,
+            0.0,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            25.4,
+            0.0
+          ],
+          "fixed": "leg_front_2",
+          "mover": "rail_long_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            393.8
+          ]
+        }
+      ],
+      "step": "join-01-fillet_weld",
+      "type": "fillet_weld"
+    },
+    {
+      "a": [
+        "rail_end_1",
+        "rail_end_2"
+      ],
+      "b": [
+        "rail_long_1",
+        "rail_long_2"
+      ],
+      "consumables": {
+        "glue": false,
+        "weld_length_mm": 406.4
+      },
+      "n": 2,
+      "pairs": [
+        {
+          "a": "rail_end_1",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "rail_long_1",
+          "contact_pos_mm": [
+            0.0,
+            25.4,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            0.0,
+            25.4
+          ],
+          "fixed": "rail_long_1",
+          "mover": "rail_end_1",
+          "mover_to_pos_mm": [
+            0.0,
+            25.4,
+            393.8
+          ]
+        },
+        {
+          "a": "rail_end_1",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "rail_long_2",
+          "contact_pos_mm": [
+            0.0,
+            366.6,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            0.0,
+            25.4
+          ],
+          "fixed": "rail_long_2",
+          "mover": "rail_end_1",
+          "mover_to_pos_mm": [
+            0.0,
+            25.4,
+            393.8
+          ]
+        },
+        {
+          "a": "rail_end_2",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "rail_long_1",
+          "contact_pos_mm": [
+            1143.0,
+            25.4,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            0.0,
+            25.4
+          ],
+          "fixed": "rail_long_1",
+          "mover": "rail_end_2",
+          "mover_to_pos_mm": [
+            1143.0,
+            25.4,
+            393.8
+          ]
+        },
+        {
+          "a": "rail_end_2",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "rail_long_2",
+          "contact_pos_mm": [
+            1143.0,
+            366.6,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            0.0,
+            25.4
+          ],
+          "fixed": "rail_long_2",
+          "mover": "rail_end_2",
+          "mover_to_pos_mm": [
+            1143.0,
+            25.4,
+            393.8
+          ]
+        }
+      ],
+      "step": "join-02-fillet_weld",
+      "type": "fillet_weld"
+    },
+    {
+      "a": [
+        "rail_mid"
+      ],
+      "b": [
+        "rail_long_1",
+        "rail_long_2"
+      ],
+      "consumables": {
+        "glue": false,
+        "weld_length_mm": 203.2
+      },
+      "n": 3,
+      "pairs": [
+        {
+          "a": "rail_mid",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "rail_long_1",
+          "contact_pos_mm": [
+            571.5,
+            25.4,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            0.0,
+            25.4
+          ],
+          "fixed": "rail_long_1",
+          "mover": "rail_mid",
+          "mover_to_pos_mm": [
+            571.5,
+            25.4,
+            393.8
+          ]
+        },
+        {
+          "a": "rail_mid",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "rail_long_2",
+          "contact_pos_mm": [
+            571.5,
+            366.6,
+            393.8
+          ],
+          "contact_size_mm": [
+            25.4,
+            0.0,
+            25.4
+          ],
+          "fixed": "rail_long_2",
+          "mover": "rail_mid",
+          "mover_to_pos_mm": [
+            571.5,
+            25.4,
+            393.8
+          ]
+        }
+      ],
+      "step": "join-03-fillet_weld",
+      "type": "fillet_weld"
+    },
+    {
+      "a": [
+        "slat_1",
+        "slat_2",
+        "slat_3",
+        "slat_4"
+      ],
+      "b": [
+        "rail_long_1",
+        "rail_long_2",
+        "rail_mid",
+        "rail_end_1",
+        "rail_end_2"
+      ],
+      "consumables": {
+        "fasteners": {
+          "qty": 1.0,
+          "sku": "screw-selfdrill-10x2"
+        },
+        "glue": false
+      },
+      "n": 4,
+      "pairs": [
+        {
+          "a": "slat_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_1",
+          "contact_pos_mm": [
+            0.0,
+            25.4,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            63.6,
+            0.0
+          ],
+          "fixed": "rail_end_1",
+          "mover": "slat_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_2",
+          "contact_pos_mm": [
+            1143.0,
+            25.4,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            63.6,
+            0.0
+          ],
+          "fixed": "rail_end_2",
+          "mover": "slat_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_long_1",
+          "contact_pos_mm": [
+            0.0,
+            0.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            1168.4,
+            25.4,
+            0.0
+          ],
+          "fixed": "rail_long_1",
+          "mover": "slat_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_1",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_mid",
+          "contact_pos_mm": [
+            571.5,
+            25.4,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            63.6,
+            0.0
+          ],
+          "fixed": "rail_mid",
+          "mover": "slat_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_1",
+          "contact_pos_mm": [
+            0.0,
+            101.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            89.0,
+            0.0
+          ],
+          "fixed": "rail_end_1",
+          "mover": "slat_2",
+          "mover_to_pos_mm": [
+            0.0,
+            101.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_2",
+          "contact_pos_mm": [
+            1143.0,
+            101.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            89.0,
+            0.0
+          ],
+          "fixed": "rail_end_2",
+          "mover": "slat_2",
+          "mover_to_pos_mm": [
+            0.0,
+            101.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_2",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_mid",
+          "contact_pos_mm": [
+            571.5,
+            101.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            89.0,
+            0.0
+          ],
+          "fixed": "rail_mid",
+          "mover": "slat_2",
+          "mover_to_pos_mm": [
+            0.0,
+            101.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_3",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_1",
+          "contact_pos_mm": [
+            0.0,
+            202.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            89.0,
+            0.0
+          ],
+          "fixed": "rail_end_1",
+          "mover": "slat_3",
+          "mover_to_pos_mm": [
+            0.0,
+            202.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_3",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_2",
+          "contact_pos_mm": [
+            1143.0,
+            202.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            89.0,
+            0.0
+          ],
+          "fixed": "rail_end_2",
+          "mover": "slat_3",
+          "mover_to_pos_mm": [
+            0.0,
+            202.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_3",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_mid",
+          "contact_pos_mm": [
+            571.5,
+            202.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            89.0,
+            0.0
+          ],
+          "fixed": "rail_mid",
+          "mover": "slat_3",
+          "mover_to_pos_mm": [
+            0.0,
+            202.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_4",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_1",
+          "contact_pos_mm": [
+            0.0,
+            303.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            63.6,
+            0.0
+          ],
+          "fixed": "rail_end_1",
+          "mover": "slat_4",
+          "mover_to_pos_mm": [
+            0.0,
+            303.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_4",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_end_2",
+          "contact_pos_mm": [
+            1143.0,
+            303.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            63.6,
+            0.0
+          ],
+          "fixed": "rail_end_2",
+          "mover": "slat_4",
+          "mover_to_pos_mm": [
+            0.0,
+            303.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_4",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_long_2",
+          "contact_pos_mm": [
+            0.0,
+            366.6,
+            419.2
+          ],
+          "contact_size_mm": [
+            1168.4,
+            25.4,
+            0.0
+          ],
+          "fixed": "rail_long_2",
+          "mover": "slat_4",
+          "mover_to_pos_mm": [
+            0.0,
+            303.0,
+            419.2
+          ]
+        },
+        {
+          "a": "slat_4",
+          "approach": [
+            0,
+            0,
+            -1
+          ],
+          "b": "rail_mid",
+          "contact_pos_mm": [
+            571.5,
+            303.0,
+            419.2
+          ],
+          "contact_size_mm": [
+            25.4,
+            63.6,
+            0.0
+          ],
+          "fixed": "rail_mid",
+          "mover": "slat_4",
+          "mover_to_pos_mm": [
+            0.0,
+            303.0,
+            419.2
+          ]
+        }
+      ],
+      "step": "install-suspension",
+      "type": "butt"
+    }
+  ],
+  "layers": [
+    "frame",
+    "joints",
+    "panels",
+    "suspension",
+    "padding",
+    "upholstery",
+    "hardware",
+    "finish"
+  ],
+  "name": "Steel bench, welded 1 in tube frame with pine slats",
+  "overall_mm": [
+    1168.3999999999999,
+    392.0,
+    457.2
+  ],
+  "parts": [
+    {
+      "appear_step": 3,
+      "base": "leg_front",
+      "class": "tube",
+      "cut_length_mm": 393.8,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "leg_front_1",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "z",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        25.4,
+        393.8
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 3,
+      "base": "leg_front",
+      "class": "tube",
+      "cut_length_mm": 393.8,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "leg_front_2",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        1143.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "z",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        25.4,
+        393.8
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 3,
+      "base": "leg_back",
+      "class": "tube",
+      "cut_length_mm": 393.8,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "leg_back_1",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        0.0,
+        366.6,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "z",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        25.4,
+        393.8
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 3,
+      "base": "leg_back",
+      "class": "tube",
+      "cut_length_mm": 393.8,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "leg_back_2",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        1143.0,
+        366.6,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "z",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        25.4,
+        393.8
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 3,
+      "base": "rail_long",
+      "class": "tube",
+      "cut_length_mm": 1168.4,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_long_1",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        0.0,
+        0.0,
+        393.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "x",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        1168.4,
+        25.4,
+        25.4
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 3,
+      "base": "rail_long",
+      "class": "tube",
+      "cut_length_mm": 1168.4,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_long_2",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        0.0,
+        366.6,
+        393.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "x",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        1168.4,
+        25.4,
+        25.4
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 4,
+      "base": "rail_end",
+      "class": "tube",
+      "cut_length_mm": 341.2,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_end_1",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        0.0,
+        25.4,
+        393.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "y",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        341.2,
+        25.4
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 4,
+      "base": "rail_end",
+      "class": "tube",
+      "cut_length_mm": 341.2,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_end_2",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        1143.0,
+        25.4,
+        393.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "y",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        341.2,
+        25.4
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 5,
+      "base": "rail_mid",
+      "class": "tube",
+      "cut_length_mm": 341.2,
+      "cut_ref": {
+        "sku": "tube-sq-1x1-14ga-20ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "rail_mid",
+      "layer": "frame",
+      "material": "tube_sq",
+      "pos_mm": [
+        571.5,
+        25.4,
+        393.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "axis": "y",
+        "kind": "tube",
+        "wall_mm": 2.1
+      },
+      "size_mm": [
+        25.4,
+        341.2,
+        25.4
+      ],
+      "stock_sku": "tube-sq-1x1-14ga-20ft"
+    },
+    {
+      "appear_step": 8,
+      "base": "slat",
+      "class": "lumber",
+      "cut_length_mm": 1168.4,
+      "cut_ref": {
+        "sku": "pine-2x4-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "slat_1",
+      "layer": "suspension",
+      "material": "pine_2x4",
+      "pos_mm": [
+        0.0,
+        0.0,
+        419.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        1168.4,
+        89.0,
+        38.0
+      ],
+      "stock_sku": "pine-2x4-8ft"
+    },
+    {
+      "appear_step": 8,
+      "base": "slat",
+      "class": "lumber",
+      "cut_length_mm": 1168.4,
+      "cut_ref": {
+        "sku": "pine-2x4-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "slat_2",
+      "layer": "suspension",
+      "material": "pine_2x4",
+      "pos_mm": [
+        0.0,
+        101.0,
+        419.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        1168.4,
+        89.0,
+        38.0
+      ],
+      "stock_sku": "pine-2x4-8ft"
+    },
+    {
+      "appear_step": 8,
+      "base": "slat",
+      "class": "lumber",
+      "cut_length_mm": 1168.4,
+      "cut_ref": {
+        "sku": "pine-2x4-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "slat_3",
+      "layer": "suspension",
+      "material": "pine_2x4",
+      "pos_mm": [
+        0.0,
+        202.0,
+        419.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        1168.4,
+        89.0,
+        38.0
+      ],
+      "stock_sku": "pine-2x4-8ft"
+    },
+    {
+      "appear_step": 8,
+      "base": "slat",
+      "class": "lumber",
+      "cut_length_mm": 1168.4,
+      "cut_ref": {
+        "sku": "pine-2x4-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "slat_4",
+      "layer": "suspension",
+      "material": "pine_2x4",
+      "pos_mm": [
+        0.0,
+        303.0,
+        419.2
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        1168.4,
+        89.0,
+        38.0
+      ],
+      "stock_sku": "pine-2x4-8ft"
+    }
+  ],
+  "slug": "steel-bench",
+  "steps": [
+    {
+      "depends_on": [],
+      "est_minutes": 22,
+      "id": "cut-pine_2x4",
+      "joints": [],
+      "kind": "cut",
+      "n": 1,
+      "parts": [
+        "slat_1",
+        "slat_2",
+        "slat_3",
+        "slat_4"
+      ],
+      "station": "mitre-saw",
+      "title": "Cut pine_2x4",
+      "tool": "tape measure",
+      "tools": [
+        "tape measure",
+        "mitre saw"
+      ],
+      "trade": "wood",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [],
+      "est_minutes": 37,
+      "id": "cut-tube_sq",
+      "joints": [],
+      "kind": "cut",
+      "n": 2,
+      "parts": [
+        "leg_back_1",
+        "leg_back_2",
+        "leg_front_1",
+        "leg_front_2",
+        "rail_end_1",
+        "rail_end_2",
+        "rail_long_1",
+        "rail_long_2",
+        "rail_mid"
+      ],
+      "station": "chop-saw",
+      "title": "Cut tube_sq",
+      "tool": "chop saw or band saw",
+      "tools": [
+        "chop saw or band saw",
+        "tape measure"
+      ],
+      "trade": "weld",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [
+        "cut-tube_sq"
+      ],
+      "est_minutes": 17,
+      "id": "join-01-fillet_weld",
+      "joints": [
+        1
+      ],
+      "kind": "join",
+      "n": 3,
+      "parts": [
+        "leg_back_1",
+        "leg_back_2",
+        "leg_front_1",
+        "leg_front_2",
+        "rail_long_1",
+        "rail_long_2"
+      ],
+      "station": "weld-table",
+      "title": "Join: fillet weld",
+      "tool": null,
+      "tools": [],
+      "trade": "weld",
+      "visible_parts": 6
+    },
+    {
+      "depends_on": [
+        "cut-tube_sq"
+      ],
+      "est_minutes": 13,
+      "id": "join-02-fillet_weld",
+      "joints": [
+        2
+      ],
+      "kind": "join",
+      "n": 4,
+      "parts": [
+        "rail_end_1",
+        "rail_end_2",
+        "rail_long_1",
+        "rail_long_2"
+      ],
+      "station": "weld-table",
+      "title": "Join: fillet weld",
+      "tool": null,
+      "tools": [],
+      "trade": "weld",
+      "visible_parts": 8
+    },
+    {
+      "depends_on": [
+        "cut-tube_sq"
+      ],
+      "est_minutes": 11,
+      "id": "join-03-fillet_weld",
+      "joints": [
+        3
+      ],
+      "kind": "join",
+      "n": 5,
+      "parts": [
+        "rail_long_1",
+        "rail_long_2",
+        "rail_mid"
+      ],
+      "station": "weld-table",
+      "title": "Join: fillet weld",
+      "tool": null,
+      "tools": [],
+      "trade": "weld",
+      "visible_parts": 9
+    },
+    {
+      "depends_on": [
+        "cut-tube_sq",
+        "join-01-fillet_weld",
+        "join-02-fillet_weld",
+        "join-03-fillet_weld"
+      ],
+      "est_minutes": 56,
+      "id": "finish-01",
+      "joints": [],
+      "kind": "finish",
+      "n": 6,
+      "parts": [
+        "leg_back_1",
+        "leg_back_2",
+        "leg_front_1",
+        "leg_front_2",
+        "rail_end_1",
+        "rail_end_2",
+        "rail_long_1",
+        "rail_long_2",
+        "rail_mid"
+      ],
+      "station": "finish-booth",
+      "title": "Sand and finish 9 parts",
+      "tool": null,
+      "tools": [],
+      "trade": "finish",
+      "visible_parts": 9
+    },
+    {
+      "depends_on": [
+        "cut-pine_2x4"
+      ],
+      "est_minutes": 36,
+      "id": "finish-02",
+      "joints": [],
+      "kind": "finish",
+      "n": 7,
+      "parts": [
+        "slat_1",
+        "slat_2",
+        "slat_3",
+        "slat_4"
+      ],
+      "station": "finish-booth",
+      "title": "Sand and finish 4 parts",
+      "tool": null,
+      "tools": [],
+      "trade": "finish",
+      "visible_parts": 9
+    },
+    {
+      "depends_on": [
+        "cut-pine_2x4",
+        "cut-tube_sq",
+        "finish-01",
+        "finish-02"
+      ],
+      "est_minutes": 37,
+      "id": "install-suspension",
+      "joints": [
+        4
+      ],
+      "kind": "install",
+      "n": 8,
+      "parts": [
+        "rail_end_1",
+        "rail_end_2",
+        "rail_long_1",
+        "rail_long_2",
+        "rail_mid",
+        "slat_1",
+        "slat_2",
+        "slat_3",
+        "slat_4"
+      ],
+      "station": "assembly-bench",
+      "title": "Install suspension",
+      "tool": null,
+      "tools": [],
+      "trade": "upholstery",
+      "visible_parts": 13
+    }
+  ],
+  "stock": [
+    {
+      "class": "lumber",
+      "length": 2438.4,
+      "name": "Pine 2x4 x 8 ft",
+      "nominal": "2x4",
+      "price": 5.5,
+      "section": [
+        38.1,
+        88.9
+      ],
+      "sku": "pine-2x4-8ft",
+      "unit": "ea"
+    },
+    {
+      "class": "tube",
+      "length": 6096.0,
+      "name": "Steel square tube 1x1 in, 14 ga, 20 ft",
+      "price": 62.0,
+      "section": [
+        25.4,
+        25.4
+      ],
+      "sku": "tube-sq-1x1-14ga-20ft",
+      "unit": "ea",
+      "wall": 2.1
+    },
+    {
+      "class": "hardware",
+      "name": "Self-drilling screws #10 x 2 in",
+      "pack": 100,
+      "price": 12.0,
+      "sku": "screw-selfdrill-10x2",
+      "unit": "pack"
+    },
+    {
+      "class": "finish",
+      "coverage_m2": 10.0,
+      "name": "Danish oil, quart",
+      "price": 22.0,
+      "sku": "danish-oil",
+      "unit": "qt"
+    },
+    {
+      "class": "finish",
+      "coverage_m2": 8.0,
+      "name": "Satin black enamel, quart",
+      "price": 26.0,
+      "sku": "enamel-satin-black",
+      "unit": "qt"
+    }
+  ],
+  "welds": [
+    {
+      "joint": 1,
+      "type": "fillet_weld",
+      "weld_length_mm": 406.4
+    },
+    {
+      "joint": 2,
+      "type": "fillet_weld",
+      "weld_length_mm": 406.4
+    },
+    {
+      "joint": 3,
+      "type": "fillet_weld",
+      "weld_length_mm": 203.2
+    }
+  ]
+}

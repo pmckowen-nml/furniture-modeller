@@ -1,0 +1,6 @@
+# Sheet goods and foam slabs. size is [width, length] in mm; length is the grain direction.
+# Prices are placeholders. Foam sizes are a supplier table [S], not constants (docs/PRIOR-ART.md).
+stock:
+  - {sku: ply-birch-3q-4x8, class: sheet, name: "Birch plywood 3/4 in, 4x8 ft", size: [1219.2, 2438.4], thickness: 18.0, unit: ea, price: 92.00}
+  - {sku: ply-birch-1q-4x8, class: sheet, name: "Birch plywood 1/4 in, 4x8 ft", size: [1219.2, 2438.4], thickness: 6.0,  unit: ea, price: 48.00}
+  - {sku: foam-hd-4in-48x72, class: foam, name: "HD foam slab 4 in, 48x72 in",  size: [1219.2, 1828.8], thickness: 101.6, unit: ea, price: 140.00}

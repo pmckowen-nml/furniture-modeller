@@ -1,0 +1,1781 @@
+{
+  "bbox_mm": {
+    "max": [
+      762.0,
+      285.75,
+      1828.8
+    ],
+    "min": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size": [
+      762.0,
+      285.75,
+      1828.8
+    ]
+  },
+  "cover": {
+    "panels": [],
+    "seams": []
+  },
+  "cut_plans": {
+    "plans": [
+      {
+        "kerf": 3.2,
+        "kind": "2d",
+        "sheet": [
+          2438.4,
+          1219.2
+        ],
+        "sku": "ply-birch-1q-4x8",
+        "stock": [
+          {
+            "n": 1,
+            "offcut_area": 1579351.68,
+            "placements": [
+              {
+                "h": 762.0,
+                "part": "back",
+                "rotated": false,
+                "w": 1828.8,
+                "x": 0.0,
+                "y": 0.0
+              }
+            ],
+            "used_area": 1393545.6
+          }
+        ]
+      },
+      {
+        "kerf": 3.2,
+        "kind": "2d",
+        "sheet": [
+          2438.4,
+          1219.2
+        ],
+        "sku": "ply-birch-3q-4x8",
+        "stock": [
+          {
+            "n": 1,
+            "offcut_area": 882289.08,
+            "placements": [
+              {
+                "h": 260.75,
+                "part": "side_1",
+                "rotated": false,
+                "w": 1828.8,
+                "x": 0.0,
+                "y": 0.0
+              },
+              {
+                "h": 260.75,
+                "part": "side_2",
+                "rotated": false,
+                "w": 1828.8,
+                "x": 0.0,
+                "y": 263.95
+              },
+              {
+                "h": 260.75,
+                "part": "bottom",
+                "rotated": false,
+                "w": 738.0,
+                "x": 0.0,
+                "y": 527.9
+              },
+              {
+                "h": 260.75,
+                "part": "top",
+                "rotated": false,
+                "w": 738.0,
+                "x": 0.0,
+                "y": 791.8499999999999
+              },
+              {
+                "h": 254.75,
+                "part": "shelf_1",
+                "rotated": false,
+                "w": 738.0,
+                "x": 741.2,
+                "y": 527.9
+              },
+              {
+                "h": 254.75,
+                "part": "shelf_2",
+                "rotated": false,
+                "w": 738.0,
+                "x": 741.2,
+                "y": 785.8499999999999
+              },
+              {
+                "h": 254.75,
+                "part": "shelf_3",
+                "rotated": false,
+                "w": 738.0,
+                "x": 1482.4,
+                "y": 527.9
+              },
+              {
+                "h": 254.75,
+                "part": "shelf_4",
+                "rotated": false,
+                "w": 738.0,
+                "x": 1482.4,
+                "y": 785.8499999999999
+              }
+            ],
+            "used_area": 2090608.2
+          }
+        ]
+      },
+      {
+        "end_trim": 12.0,
+        "kerf": 3.2,
+        "kind": "1d",
+        "sku": "poplar-1x2-8ft",
+        "stock": [
+          {
+            "cuts": [
+              {
+                "length": 1828.8,
+                "part": "stile_1"
+              }
+            ],
+            "n": 1,
+            "offcut": 585.6,
+            "used": 1828.8
+          },
+          {
+            "cuts": [
+              {
+                "length": 1828.8,
+                "part": "stile_2"
+              }
+            ],
+            "n": 2,
+            "offcut": 585.6,
+            "used": 1828.8
+          },
+          {
+            "cuts": [
+              {
+                "length": 686.0,
+                "part": "rail_1"
+              },
+              {
+                "length": 686.0,
+                "part": "rail_2"
+              }
+            ],
+            "n": 3,
+            "offcut": 1039.2,
+            "used": 1375.2
+          }
+        ],
+        "stock_length": 2438.4
+      }
+    ],
+    "unplaced": []
+  },
+  "finish": [
+    {
+      "coats": [
+        {
+          "n": 3,
+          "product": "waterborne-poly"
+        }
+      ],
+      "parts": [
+        "side_1",
+        "side_2",
+        "top",
+        "bottom",
+        "shelf_1",
+        "shelf_2",
+        "shelf_3",
+        "shelf_4",
+        "stile_1",
+        "stile_2",
+        "rail_1",
+        "rail_2"
+      ],
+      "sand": [
+        120,
+        180
+      ]
+    }
+  ],
+  "format": "furniture-game/2",
+  "joints": [
+    {
+      "a": [
+        "top"
+      ],
+      "b": [
+        "side_1",
+        "side_2"
+      ],
+      "consumables": {
+        "glue": true
+      },
+      "depth_mm": 6.0,
+      "n": 1,
+      "pairs": [
+        {
+          "a": "top",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            1810.8
+          ],
+          "contact_size_mm": [
+            6.0,
+            260.75,
+            18.0
+          ],
+          "fixed": "top",
+          "mover": "side_1",
+          "mover_to_pos_mm": [
+            0.0,
+            19.0,
+            0.0
+          ]
+        },
+        {
+          "a": "top",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            1810.8
+          ],
+          "contact_size_mm": [
+            6.0,
+            260.75,
+            18.0
+          ],
+          "fixed": "top",
+          "mover": "side_2",
+          "mover_to_pos_mm": [
+            744.0,
+            19.0,
+            0.0
+          ]
+        }
+      ],
+      "step": "join-01-dado",
+      "type": "dado"
+    },
+    {
+      "a": [
+        "bottom"
+      ],
+      "b": [
+        "side_1",
+        "side_2"
+      ],
+      "consumables": {
+        "glue": true
+      },
+      "depth_mm": 6.0,
+      "n": 2,
+      "pairs": [
+        {
+          "a": "bottom",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            6.0,
+            260.75,
+            18.0
+          ],
+          "fixed": "side_1",
+          "mover": "bottom",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            0.0
+          ]
+        },
+        {
+          "a": "bottom",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            6.0,
+            260.75,
+            18.0
+          ],
+          "fixed": "side_2",
+          "mover": "bottom",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            0.0
+          ]
+        }
+      ],
+      "step": "join-02-dado",
+      "type": "dado"
+    },
+    {
+      "a": [
+        "shelf_1",
+        "shelf_2",
+        "shelf_3",
+        "shelf_4"
+      ],
+      "b": [
+        "side_1",
+        "side_2"
+      ],
+      "consumables": {
+        "glue": true
+      },
+      "depth_mm": 6.0,
+      "n": 3,
+      "pairs": [
+        {
+          "a": "shelf_1",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            362.16
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_1",
+          "mover": "shelf_1",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            362.16
+          ]
+        },
+        {
+          "a": "shelf_1",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            362.16
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_2",
+          "mover": "shelf_1",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            362.16
+          ]
+        },
+        {
+          "a": "shelf_2",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            724.32
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_1",
+          "mover": "shelf_2",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            724.32
+          ]
+        },
+        {
+          "a": "shelf_2",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            724.32
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_2",
+          "mover": "shelf_2",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            724.32
+          ]
+        },
+        {
+          "a": "shelf_3",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            1086.48
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_1",
+          "mover": "shelf_3",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            1086.48
+          ]
+        },
+        {
+          "a": "shelf_3",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            1086.48
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_2",
+          "mover": "shelf_3",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            1086.48
+          ]
+        },
+        {
+          "a": "shelf_4",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            1448.64
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_1",
+          "mover": "shelf_4",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            1448.64
+          ]
+        },
+        {
+          "a": "shelf_4",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            1448.64
+          ],
+          "contact_size_mm": [
+            6.0,
+            254.75,
+            18.0
+          ],
+          "fixed": "side_2",
+          "mover": "shelf_4",
+          "mover_to_pos_mm": [
+            12.0,
+            19.0,
+            1448.64
+          ]
+        }
+      ],
+      "step": "join-03-dado",
+      "type": "dado"
+    },
+    {
+      "a": [
+        "rail_1",
+        "rail_2"
+      ],
+      "b": [
+        "stile_1",
+        "stile_2"
+      ],
+      "consumables": {
+        "fasteners": {
+          "qty": 2.0,
+          "sku": "pocket-screw-1q25-fine"
+        },
+        "glue": false
+      },
+      "n": 4,
+      "pairs": [
+        {
+          "a": "rail_1",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "stile_1",
+          "contact_pos_mm": [
+            38.0,
+            0.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            38.0
+          ],
+          "fixed": "rail_1",
+          "mover": "stile_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_1",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "stile_2",
+          "contact_pos_mm": [
+            724.0,
+            0.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            38.0
+          ],
+          "fixed": "rail_1",
+          "mover": "stile_2",
+          "mover_to_pos_mm": [
+            724.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_2",
+          "approach": [
+            1,
+            0,
+            0
+          ],
+          "b": "stile_1",
+          "contact_pos_mm": [
+            38.0,
+            0.0,
+            1790.8
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            38.0
+          ],
+          "fixed": "rail_2",
+          "mover": "stile_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "rail_2",
+          "approach": [
+            -1,
+            0,
+            0
+          ],
+          "b": "stile_2",
+          "contact_pos_mm": [
+            724.0,
+            0.0,
+            1790.8
+          ],
+          "contact_size_mm": [
+            0.0,
+            19.0,
+            38.0
+          ],
+          "fixed": "rail_2",
+          "mover": "stile_2",
+          "mover_to_pos_mm": [
+            724.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "step": "join-04-pocket_screw",
+      "type": "pocket_screw"
+    },
+    {
+      "a": [
+        "stile_1",
+        "stile_2"
+      ],
+      "b": [
+        "side_1",
+        "side_2",
+        "top",
+        "bottom"
+      ],
+      "consumables": {
+        "glue": true
+      },
+      "n": 5,
+      "pairs": [
+        {
+          "a": "stile_1",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "bottom",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            26.0,
+            0.0,
+            18.0
+          ],
+          "fixed": "bottom",
+          "mover": "stile_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "stile_1",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            0.0,
+            19.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            18.0,
+            0.0,
+            1828.8
+          ],
+          "fixed": "side_1",
+          "mover": "stile_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "stile_1",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "top",
+          "contact_pos_mm": [
+            12.0,
+            19.0,
+            1810.8
+          ],
+          "contact_size_mm": [
+            26.0,
+            0.0,
+            18.0
+          ],
+          "fixed": "top",
+          "mover": "stile_1",
+          "mover_to_pos_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "stile_2",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "bottom",
+          "contact_pos_mm": [
+            724.0,
+            19.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            26.0,
+            0.0,
+            18.0
+          ],
+          "fixed": "bottom",
+          "mover": "stile_2",
+          "mover_to_pos_mm": [
+            724.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "stile_2",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            19.0,
+            0.0
+          ],
+          "contact_size_mm": [
+            18.0,
+            0.0,
+            1828.8
+          ],
+          "fixed": "side_2",
+          "mover": "stile_2",
+          "mover_to_pos_mm": [
+            724.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "a": "stile_2",
+          "approach": [
+            0,
+            1,
+            0
+          ],
+          "b": "top",
+          "contact_pos_mm": [
+            724.0,
+            19.0,
+            1810.8
+          ],
+          "contact_size_mm": [
+            26.0,
+            0.0,
+            18.0
+          ],
+          "fixed": "top",
+          "mover": "stile_2",
+          "mover_to_pos_mm": [
+            724.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "step": "join-05-butt",
+      "type": "butt"
+    },
+    {
+      "a": [
+        "back"
+      ],
+      "b": [
+        "side_1",
+        "side_2",
+        "top",
+        "bottom"
+      ],
+      "consumables": {
+        "fasteners": {
+          "sku": "brad-18ga-1in",
+          "spacing": 150.0
+        },
+        "glue": false
+      },
+      "n": 6,
+      "pairs": [
+        {
+          "a": "back",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "bottom",
+          "contact_pos_mm": [
+            12.0,
+            279.75,
+            0.0
+          ],
+          "contact_size_mm": [
+            738.0,
+            0.0,
+            18.0
+          ],
+          "fixed": "bottom",
+          "mover": "back",
+          "mover_to_pos_mm": [
+            0.0,
+            279.75,
+            0.0
+          ]
+        },
+        {
+          "a": "back",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "side_1",
+          "contact_pos_mm": [
+            0.0,
+            279.75,
+            0.0
+          ],
+          "contact_size_mm": [
+            18.0,
+            0.0,
+            1828.8
+          ],
+          "fixed": "side_1",
+          "mover": "back",
+          "mover_to_pos_mm": [
+            0.0,
+            279.75,
+            0.0
+          ]
+        },
+        {
+          "a": "back",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "side_2",
+          "contact_pos_mm": [
+            744.0,
+            279.75,
+            0.0
+          ],
+          "contact_size_mm": [
+            18.0,
+            0.0,
+            1828.8
+          ],
+          "fixed": "side_2",
+          "mover": "back",
+          "mover_to_pos_mm": [
+            0.0,
+            279.75,
+            0.0
+          ]
+        },
+        {
+          "a": "back",
+          "approach": [
+            0,
+            -1,
+            0
+          ],
+          "b": "top",
+          "contact_pos_mm": [
+            12.0,
+            279.75,
+            1810.8
+          ],
+          "contact_size_mm": [
+            738.0,
+            0.0,
+            18.0
+          ],
+          "fixed": "top",
+          "mover": "back",
+          "mover_to_pos_mm": [
+            0.0,
+            279.75,
+            0.0
+          ]
+        }
+      ],
+      "step": "join-06-butt",
+      "type": "butt"
+    }
+  ],
+  "layers": [
+    "frame",
+    "joints",
+    "panels",
+    "suspension",
+    "padding",
+    "upholstery",
+    "hardware",
+    "finish"
+  ],
+  "name": "Bookcase, 3/4 in plywood with a face frame",
+  "overall_mm": [
+    762.0,
+    285.75,
+    1828.8
+  ],
+  "parts": [
+    {
+      "appear_step": 4,
+      "base": "side",
+      "class": "sheet",
+      "cut_length_mm": 1828.8,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "side_1",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        0.0,
+        19.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        18.0,
+        260.75,
+        1828.8
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 4,
+      "base": "side",
+      "class": "sheet",
+      "cut_length_mm": 1828.8,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "side_2",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        744.0,
+        19.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        18.0,
+        260.75,
+        1828.8
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 4,
+      "base": "top",
+      "class": "sheet",
+      "cut_length_mm": 738.0,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "top",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        12.0,
+        19.0,
+        1810.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        738.0,
+        260.75,
+        18.0
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 5,
+      "base": "bottom",
+      "class": "sheet",
+      "cut_length_mm": 738.0,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "bottom",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        12.0,
+        19.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        738.0,
+        260.75,
+        18.0
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 6,
+      "base": "shelf",
+      "class": "sheet",
+      "cut_length_mm": 738.0,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "shelf_1",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        12.0,
+        19.0,
+        362.16
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        738.0,
+        254.75,
+        18.0
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 6,
+      "base": "shelf",
+      "class": "sheet",
+      "cut_length_mm": 738.0,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "shelf_2",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        12.0,
+        19.0,
+        724.32
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        738.0,
+        254.75,
+        18.0
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 6,
+      "base": "shelf",
+      "class": "sheet",
+      "cut_length_mm": 738.0,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "shelf_3",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        12.0,
+        19.0,
+        1086.48
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        738.0,
+        254.75,
+        18.0
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 6,
+      "base": "shelf",
+      "class": "sheet",
+      "cut_length_mm": 738.0,
+      "cut_ref": {
+        "sku": "ply-birch-3q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "shelf_4",
+      "layer": "panels",
+      "material": "ply_birch_18",
+      "pos_mm": [
+        12.0,
+        19.0,
+        1448.64
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        738.0,
+        254.75,
+        18.0
+      ],
+      "stock_sku": "ply-birch-3q-4x8"
+    },
+    {
+      "appear_step": 9,
+      "base": "back",
+      "class": "sheet",
+      "cut_length_mm": 1828.8,
+      "cut_ref": {
+        "sku": "ply-birch-1q-4x8",
+        "stock_n": 1
+      },
+      "grain": "l",
+      "id": "back",
+      "layer": "panels",
+      "material": "ply_back_6",
+      "pos_mm": [
+        0.0,
+        279.75,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        762.0,
+        6.0,
+        1828.8
+      ],
+      "stock_sku": "ply-birch-1q-4x8"
+    },
+    {
+      "appear_step": 7,
+      "base": "stile",
+      "class": "lumber",
+      "cut_length_mm": 1828.8,
+      "cut_ref": {
+        "sku": "poplar-1x2-8ft",
+        "stock_n": 1
+      },
+      "grain": "none",
+      "id": "stile_1",
+      "layer": "frame",
+      "material": "poplar_1x2",
+      "pos_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        38.0,
+        19.0,
+        1828.8
+      ],
+      "stock_sku": "poplar-1x2-8ft"
+    },
+    {
+      "appear_step": 7,
+      "base": "stile",
+      "class": "lumber",
+      "cut_length_mm": 1828.8,
+      "cut_ref": {
+        "sku": "poplar-1x2-8ft",
+        "stock_n": 2
+      },
+      "grain": "none",
+      "id": "stile_2",
+      "layer": "frame",
+      "material": "poplar_1x2",
+      "pos_mm": [
+        724.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        38.0,
+        19.0,
+        1828.8
+      ],
+      "stock_sku": "poplar-1x2-8ft"
+    },
+    {
+      "appear_step": 7,
+      "base": "rail",
+      "class": "lumber",
+      "cut_length_mm": 686.0,
+      "cut_ref": {
+        "sku": "poplar-1x2-8ft",
+        "stock_n": 3
+      },
+      "grain": "none",
+      "id": "rail_1",
+      "layer": "frame",
+      "material": "poplar_1x2",
+      "pos_mm": [
+        38.0,
+        0.0,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        686.0,
+        19.0,
+        38.0
+      ],
+      "stock_sku": "poplar-1x2-8ft"
+    },
+    {
+      "appear_step": 7,
+      "base": "rail",
+      "class": "lumber",
+      "cut_length_mm": 686.0,
+      "cut_ref": {
+        "sku": "poplar-1x2-8ft",
+        "stock_n": 3
+      },
+      "grain": "none",
+      "id": "rail_2",
+      "layer": "frame",
+      "material": "poplar_1x2",
+      "pos_mm": [
+        38.0,
+        0.0,
+        1790.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "shape": {
+        "kind": "box"
+      },
+      "size_mm": [
+        686.0,
+        19.0,
+        38.0
+      ],
+      "stock_sku": "poplar-1x2-8ft"
+    }
+  ],
+  "slug": "bookcase",
+  "steps": [
+    {
+      "depends_on": [],
+      "est_minutes": 13,
+      "id": "cut-ply_back_6",
+      "joints": [],
+      "kind": "cut",
+      "n": 1,
+      "parts": [
+        "back"
+      ],
+      "station": "table-saw",
+      "title": "Cut ply_back_6",
+      "tool": "track saw or table saw",
+      "tools": [
+        "track saw or table saw",
+        "tape measure"
+      ],
+      "trade": "wood",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [],
+      "est_minutes": 34,
+      "id": "cut-ply_birch_18",
+      "joints": [],
+      "kind": "cut",
+      "n": 2,
+      "parts": [
+        "bottom",
+        "shelf_1",
+        "shelf_2",
+        "shelf_3",
+        "shelf_4",
+        "side_1",
+        "side_2",
+        "top"
+      ],
+      "station": "table-saw",
+      "title": "Cut ply_birch_18",
+      "tool": "track saw or table saw",
+      "tools": [
+        "track saw or table saw",
+        "tape measure"
+      ],
+      "trade": "wood",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [],
+      "est_minutes": 22,
+      "id": "cut-poplar_1x2",
+      "joints": [],
+      "kind": "cut",
+      "n": 3,
+      "parts": [
+        "rail_1",
+        "rail_2",
+        "stile_1",
+        "stile_2"
+      ],
+      "station": "mitre-saw",
+      "title": "Cut poplar_1x2",
+      "tool": "tape measure",
+      "tools": [
+        "tape measure",
+        "mitre saw"
+      ],
+      "trade": "wood",
+      "visible_parts": 0
+    },
+    {
+      "depends_on": [
+        "cut-ply_birch_18"
+      ],
+      "est_minutes": 11,
+      "id": "join-01-dado",
+      "joints": [
+        1
+      ],
+      "kind": "join",
+      "n": 4,
+      "parts": [
+        "side_1",
+        "side_2",
+        "top"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: dado",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 3
+    },
+    {
+      "depends_on": [
+        "cut-ply_birch_18"
+      ],
+      "est_minutes": 11,
+      "id": "join-02-dado",
+      "joints": [
+        2
+      ],
+      "kind": "join",
+      "n": 5,
+      "parts": [
+        "bottom",
+        "side_1",
+        "side_2"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: dado",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 4
+    },
+    {
+      "depends_on": [
+        "cut-ply_birch_18"
+      ],
+      "est_minutes": 17,
+      "id": "join-03-dado",
+      "joints": [
+        3
+      ],
+      "kind": "join",
+      "n": 6,
+      "parts": [
+        "shelf_1",
+        "shelf_2",
+        "shelf_3",
+        "shelf_4",
+        "side_1",
+        "side_2"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: dado",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 8
+    },
+    {
+      "depends_on": [
+        "cut-poplar_1x2"
+      ],
+      "est_minutes": 13,
+      "id": "join-04-pocket_screw",
+      "joints": [
+        4
+      ],
+      "kind": "join",
+      "n": 7,
+      "parts": [
+        "rail_1",
+        "rail_2",
+        "stile_1",
+        "stile_2"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: pocket screw",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 12
+    },
+    {
+      "depends_on": [
+        "cut-ply_birch_18",
+        "cut-poplar_1x2"
+      ],
+      "est_minutes": 17,
+      "id": "join-05-butt",
+      "joints": [
+        5
+      ],
+      "kind": "join",
+      "n": 8,
+      "parts": [
+        "bottom",
+        "side_1",
+        "side_2",
+        "stile_1",
+        "stile_2",
+        "top"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: butt",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 12
+    },
+    {
+      "depends_on": [
+        "cut-ply_back_6",
+        "cut-ply_birch_18"
+      ],
+      "est_minutes": 15,
+      "id": "join-06-butt",
+      "joints": [
+        6
+      ],
+      "kind": "join",
+      "n": 9,
+      "parts": [
+        "back",
+        "bottom",
+        "side_1",
+        "side_2",
+        "top"
+      ],
+      "station": "assembly-bench",
+      "title": "Join: butt",
+      "tool": null,
+      "tools": [],
+      "trade": "wood",
+      "visible_parts": 13
+    },
+    {
+      "depends_on": [
+        "cut-ply_birch_18",
+        "cut-poplar_1x2",
+        "join-01-dado",
+        "join-02-dado",
+        "join-03-dado",
+        "join-04-pocket_screw",
+        "join-05-butt",
+        "join-06-butt"
+      ],
+      "est_minutes": 68,
+      "id": "finish-01",
+      "joints": [],
+      "kind": "finish",
+      "n": 10,
+      "parts": [
+        "bottom",
+        "rail_1",
+        "rail_2",
+        "shelf_1",
+        "shelf_2",
+        "shelf_3",
+        "shelf_4",
+        "side_1",
+        "side_2",
+        "stile_1",
+        "stile_2",
+        "top"
+      ],
+      "station": "finish-booth",
+      "title": "Sand and finish 12 parts",
+      "tool": null,
+      "tools": [],
+      "trade": "finish",
+      "visible_parts": 13
+    }
+  ],
+  "stock": [
+    {
+      "class": "sheet",
+      "name": "Birch plywood 1/4 in, 4x8 ft",
+      "price": 48.0,
+      "size": [
+        1219.2,
+        2438.4
+      ],
+      "sku": "ply-birch-1q-4x8",
+      "thickness": 6.0,
+      "unit": "ea"
+    },
+    {
+      "class": "sheet",
+      "name": "Birch plywood 3/4 in, 4x8 ft",
+      "price": 92.0,
+      "size": [
+        1219.2,
+        2438.4
+      ],
+      "sku": "ply-birch-3q-4x8",
+      "thickness": 18.0,
+      "unit": "ea"
+    },
+    {
+      "class": "lumber",
+      "length": 2438.4,
+      "name": "Poplar 1x2 x 8 ft",
+      "nominal": "1x2",
+      "price": 9.5,
+      "section": [
+        19.05,
+        38.1
+      ],
+      "sku": "poplar-1x2-8ft",
+      "unit": "ea"
+    },
+    {
+      "class": "hardware",
+      "name": "Brad nails 18 ga, 1 in",
+      "pack": 1000,
+      "price": 7.0,
+      "sku": "brad-18ga-1in",
+      "unit": "pack"
+    },
+    {
+      "class": "hardware",
+      "name": "Pocket screws 1-1/4 in, fine thread",
+      "pack": 100,
+      "price": 8.0,
+      "sku": "pocket-screw-1q25-fine",
+      "unit": "pack"
+    },
+    {
+      "class": "finish",
+      "coverage_m2": 9.0,
+      "name": "Waterborne polyurethane, quart",
+      "price": 24.0,
+      "sku": "waterborne-poly",
+      "unit": "qt"
+    }
+  ],
+  "welds": []
+}

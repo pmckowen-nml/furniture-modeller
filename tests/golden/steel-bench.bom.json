@@ -1,0 +1,70 @@
+{
+  "lines": [
+    {
+      "class": "finish",
+      "cost": 22.0,
+      "measure": "m2_coats",
+      "name": "Danish oil, quart",
+      "needed": 2.428,
+      "purchased": 10.0,
+      "sku": "danish-oil",
+      "source": "finish",
+      "to_buy": 1,
+      "unit": "qt",
+      "waste": 0.7572
+    },
+    {
+      "class": "finish",
+      "cost": 26.0,
+      "measure": "m2_coats",
+      "name": "Satin black enamel, quart",
+      "needed": 1.026,
+      "purchased": 8.0,
+      "sku": "enamel-satin-black",
+      "source": "finish",
+      "to_buy": 1,
+      "unit": "qt",
+      "waste": 0.8717
+    },
+    {
+      "class": "lumber",
+      "cost": 11.0,
+      "measure": "length_mm",
+      "name": "Pine 2x4 x 8 ft",
+      "needed": 4673.6,
+      "purchased": 4876.8,
+      "sku": "pine-2x4-8ft",
+      "source": "cutplan",
+      "to_buy": 2,
+      "unit": "ea",
+      "waste": 0.0417
+    },
+    {
+      "class": "hardware",
+      "cost": 12.0,
+      "measure": "count",
+      "name": "Self-drilling screws #10 x 2 in",
+      "needed": 14,
+      "purchased": 100,
+      "sku": "screw-selfdrill-10x2",
+      "source": "joints",
+      "to_buy": 1,
+      "unit": "pack",
+      "waste": 0.86
+    },
+    {
+      "class": "tube",
+      "cost": 62.0,
+      "measure": "length_mm",
+      "name": "Steel square tube 1x1 in, 14 ga, 20 ft",
+      "needed": 4935.6,
+      "purchased": 6096.0,
+      "sku": "tube-sq-1x1-14ga-20ft",
+      "source": "cutplan",
+      "to_buy": 1,
+      "unit": "ea",
+      "waste": 0.1904
+    }
+  ],
+  "total_cost": 133.0
+}

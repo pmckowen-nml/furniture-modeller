@@ -1,0 +1,117 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "furniture design document, schema v1",
+  "type": "object",
+  "required": ["schema_version", "slug", "name", "parameters", "overall", "materials", "parts"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type": "string", "minLength": 1},
+    "kind": {"type": "string"},
+    "status": {"enum": ["draft", "ready", "building", "built"]},
+    "parameters": {"type": "object", "additionalProperties": {"$ref": "#/definitions/expr"}},
+    "overall": {
+      "type": "object",
+      "required": ["w", "d", "h"],
+      "additionalProperties": false,
+      "properties": {"w": {"$ref": "#/definitions/expr"}, "d": {"$ref": "#/definitions/expr"}, "h": {"$ref": "#/definitions/expr"}}
+    },
+    "materials": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["class", "stock"],
+        "additionalProperties": false,
+        "properties": {
+          "class": {"enum": ["lumber", "sheet", "tube", "foam", "webbing"]},
+          "stock": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "parts": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/part"}},
+    "joints": {"type": "array", "items": {"$ref": "#/definitions/joint"}},
+    "finish": {"type": "array", "items": {"$ref": "#/definitions/finish"}}
+  },
+  "definitions": {
+    "expr": {"type": ["number", "string"]},
+    "vec3": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"$ref": "#/definitions/expr"}},
+    "idlist": {
+      "oneOf": [
+        {"type": "string", "minLength": 1},
+        {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      ]
+    },
+    "part": {
+      "type": "object",
+      "required": ["id", "layer", "material", "l", "w", "t", "box"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+        "layer": {"enum": ["frame", "joints", "panels", "suspension", "padding", "upholstery", "hardware", "finish"]},
+        "material": {"type": "string", "minLength": 1},
+        "l": {"$ref": "#/definitions/expr"},
+        "w": {"$ref": "#/definitions/expr"},
+        "t": {"$ref": "#/definitions/expr"},
+        "grain": {"enum": ["l", "w", "none"]},
+        "repeat": {
+          "type": "object",
+          "required": ["n", "pitch"],
+          "additionalProperties": false,
+          "properties": {"n": {"$ref": "#/definitions/expr"}, "pitch": {"$ref": "#/definitions/vec3"}}
+        },
+        "box": {
+          "type": "object",
+          "required": ["pos", "size"],
+          "additionalProperties": false,
+          "properties": {"pos": {"$ref": "#/definitions/vec3"}, "size": {"$ref": "#/definitions/vec3"}}
+        },
+        "mitre": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {"a": {"type": "number"}, "b": {"type": "number"}}
+        },
+        "note": {"type": "string"}
+      }
+    },
+    "joint": {
+      "type": "object",
+      "required": ["type", "a", "b"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["butt", "pocket_screw", "dowel", "dado", "rabbet", "mortise_tenon", "fillet_weld", "butt_weld", "mitre_weld", "seam"]},
+        "a": {"$ref": "#/definitions/idlist"},
+        "b": {"$ref": "#/definitions/idlist"},
+        "depth": {"$ref": "#/definitions/expr"},
+        "glue": {"type": "boolean"},
+        "weld_length": {"$ref": "#/definitions/expr"},
+        "fasteners": {
+          "type": "object",
+          "required": ["sku"],
+          "additionalProperties": false,
+          "properties": {"sku": {"type": "string"}, "qty": {"$ref": "#/definitions/expr"}, "spacing": {"$ref": "#/definitions/expr"}}
+        },
+        "note": {"type": "string"}
+      }
+    },
+    "finish": {
+      "type": "object",
+      "required": ["parts"],
+      "additionalProperties": false,
+      "properties": {
+        "parts": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "sand": {"type": "array", "items": {"type": "integer"}},
+        "coats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["product", "n"],
+            "additionalProperties": false,
+            "properties": {"product": {"type": "string"}, "n": {"type": "integer", "minimum": 1}}
+          }
+        }
+      }
+    }
+  }
+}

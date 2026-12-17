@@ -1,0 +1,53 @@
+# Seed design (default, easy to replace): plywood bookcase with a poplar face frame. Schema v1.
+# Lengths are millimetres unless written with a unit. Expressions may use the parameters.
+# Axes: x width, y depth (0 is the front of the face frame), z height. Every part carries its box.
+schema_version: 1
+slug: bookcase
+name: "Bookcase, 3/4 in plywood with a face frame"
+kind: case
+status: draft
+parameters:
+  width: 30in          # overall
+  height: 72in
+  depth: 11.25in       # overall, face frame to back
+  shelves: 4           # adjustable count between top and bottom
+  ply: 18              # actual thickness of nominal 3/4 in plywood
+  dado: 6              # dado depth
+  back_t: 6            # 1/4 in back
+  fr_t: 19             # face frame thickness (1x stock)
+  fr_w: 38             # face frame width (1x2 stock)
+  body_d: depth - back_t - fr_t
+  gap: (height - (shelves + 2) * ply) / (shelves + 1)   # clear space between boards
+overall: {w: width, d: depth, h: height}
+materials:
+  ply_birch_18:  {class: sheet,  stock: ply-birch-3q-4x8}
+  ply_back_6:    {class: sheet,  stock: ply-birch-1q-4x8}
+  poplar_1x2:    {class: lumber, stock: poplar-1x2-8ft}     # actual 19 x 38
+parts:
+  - {id: side,   layer: panels, material: ply_birch_18, l: height, w: body_d, t: ply, grain: l,
+     repeat: {n: 2, pitch: [width - ply, 0, 0]},
+     box: {pos: [0, fr_t, 0], size: [ply, body_d, height]}}
+  - {id: top,    layer: panels, material: ply_birch_18, l: width - 2*ply + 2*dado, w: body_d, t: ply, grain: l,
+     box: {pos: [ply - dado, fr_t, height - ply], size: [width - 2*ply + 2*dado, body_d, ply]}}
+  - {id: bottom, layer: panels, material: ply_birch_18, l: width - 2*ply + 2*dado, w: body_d, t: ply, grain: l,
+     box: {pos: [ply - dado, fr_t, 0], size: [width - 2*ply + 2*dado, body_d, ply]}}
+  - {id: shelf,  layer: panels, material: ply_birch_18, l: width - 2*ply + 2*dado, w: body_d - 6, t: ply, grain: l,
+     repeat: {n: shelves, pitch: [0, 0, gap + ply]},
+     box: {pos: [ply - dado, fr_t, ply + gap], size: [width - 2*ply + 2*dado, body_d - 6, ply]}}
+  - {id: back,   layer: panels, material: ply_back_6, l: height, w: width, t: back_t, grain: l,
+     box: {pos: [0, depth - back_t, 0], size: [width, back_t, height]}}
+  - {id: stile,  layer: frame, material: poplar_1x2, l: height, w: fr_w, t: fr_t,
+     repeat: {n: 2, pitch: [width - fr_w, 0, 0]},
+     box: {pos: [0, 0, 0], size: [fr_w, fr_t, height]}}
+  - {id: rail,   layer: frame, material: poplar_1x2, l: width - 2*fr_w, w: fr_w, t: fr_t,
+     repeat: {n: 2, pitch: [0, 0, height - fr_w]},
+     box: {pos: [fr_w, 0, 0], size: [width - 2*fr_w, fr_t, fr_w]}}
+joints:
+  - {type: dado,         a: top,    b: side, depth: dado, glue: true}
+  - {type: dado,         a: bottom, b: side, depth: dado, glue: true}
+  - {type: dado,         a: shelf,  b: side, depth: dado, glue: true}
+  - {type: pocket_screw, a: rail,   b: stile, fasteners: {sku: pocket-screw-1q25-fine, qty: 2}}
+  - {type: butt,         a: stile,  b: [side, top, bottom], glue: true}
+  - {type: butt,         a: back,   b: [side, top, bottom], fasteners: {sku: brad-18ga-1in, spacing: 150}}
+finish:
+  - {parts: [side, top, bottom, shelf, stile, rail], sand: [120, 180], coats: [{product: waterborne-poly, n: 3}]}

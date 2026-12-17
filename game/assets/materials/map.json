@@ -1,0 +1,140 @@
+{
+ "_doc": "Catalog material -> look. Matched by the longest key that the export's material name starts with. texture = a folder in this directory; tile_mm = real size of one repeat; grain = which texture axis the grain runs along (u or v); tint multiplies the colour map; end_grain and ply_edge turn on the end and edge surfaces; bevel_mm is the edge arris. A material with no entry is drawn magenta and fails the smoke.",
+ "looks": {
+  "ash": {
+   "texture": "oak_veneer_01",
+   "tile_mm": 900,
+   "grain": "v",
+   "tint": [
+    1.0,
+    0.96,
+    0.88
+   ],
+   "roughness": 0.55,
+   "end_grain": true,
+   "bevel_mm": 1.5
+  },
+  "poplar": {
+   "texture": "ash_veneer",
+   "tile_mm": 700,
+   "grain": "u",
+   "tint": [
+    0.98,
+    1.0,
+    0.9
+   ],
+   "roughness": 0.6,
+   "end_grain": true,
+   "bevel_mm": 1.5
+  },
+  "pine": {
+   "texture": "coated_pine",
+   "tile_mm": 740,
+   "grain": "u",
+   "tint": [
+    0.88,
+    0.93,
+    0.92
+   ],
+   "roughness": 0.65,
+   "end_grain": true,
+   "bevel_mm": 3.0
+  },
+  "ply_birch": {
+   "texture": "ash_veneer",
+   "tile_mm": 1000,
+   "grain": "u",
+   "tint": [
+    1.0,
+    0.95,
+    0.84
+   ],
+   "roughness": 0.5,
+   "ply_edge": true,
+   "plies": 13,
+   "bevel_mm": 0.6
+  },
+  "ply_back": {
+   "texture": "ash_veneer",
+   "tile_mm": 1300,
+   "grain": "u",
+   "tint": [
+    0.93,
+    0.84,
+    0.7
+   ],
+   "roughness": 0.7,
+   "ply_edge": true,
+   "plies": 5,
+   "bevel_mm": 0.3
+  },
+  "tube": {
+   "texture": "",
+   "color": [
+    0.33,
+    0.35,
+    0.38
+   ],
+   "detail": "concrete_floor_worn_001",
+   "tile_mm": 400,
+   "grain": "u",
+   "roughness": 0.42,
+   "metallic": 0.9,
+   "bevel_mm": 0.0
+  },
+  "foam": {
+   "texture": "cotton_jersey",
+   "tile_mm": 110,
+   "grain": "u",
+   "tint": [
+    0.7,
+    0.66,
+    0.48
+   ],
+   "roughness": 1.0,
+   "bevel_mm": 6.0
+  },
+  "webbing": {
+   "texture": "hessian_230",
+   "tile_mm": 120,
+   "grain": "u",
+   "tint": [
+    0.9,
+    0.8,
+    0.62
+   ],
+   "roughness": 0.95,
+   "bevel_mm": 0.0
+  },
+  "trim": {
+   "texture": "oak_veneer_01",
+   "tile_mm": 1200,
+   "grain": "v",
+   "tint": [
+    0.5,
+    0.42,
+    0.33
+   ],
+   "roughness": 0.6,
+   "bevel_mm": 2.0
+  }
+ },
+ "room": {
+  "floor": {
+   "texture": "concrete_floor_worn_001",
+   "tile_mm": 3000
+  },
+  "wall": {
+   "texture": "painted_plaster_wall",
+   "tile_mm": 2000
+  },
+  "cover": {
+   "texture": "rough_linen",
+   "tile_mm": 270
+  },
+  "wear": {
+   "texture": "concrete_floor_worn_001",
+   "tile_mm": 900
+  }
+ }
+}

@@ -1,0 +1,159 @@
+{
+  "plans": [
+    {
+      "kerf": 3.2,
+      "kind": "2d",
+      "sheet": [
+        2438.4,
+        1219.2
+      ],
+      "sku": "ply-birch-1q-4x8",
+      "stock": [
+        {
+          "n": 1,
+          "offcut_area": 1579351.68,
+          "placements": [
+            {
+              "h": 762.0,
+              "part": "back",
+              "rotated": false,
+              "w": 1828.8,
+              "x": 0.0,
+              "y": 0.0
+            }
+          ],
+          "used_area": 1393545.6
+        }
+      ]
+    },
+    {
+      "kerf": 3.2,
+      "kind": "2d",
+      "sheet": [
+        2438.4,
+        1219.2
+      ],
+      "sku": "ply-birch-3q-4x8",
+      "stock": [
+        {
+          "n": 1,
+          "offcut_area": 882289.08,
+          "placements": [
+            {
+              "h": 260.75,
+              "part": "side_1",
+              "rotated": false,
+              "w": 1828.8,
+              "x": 0.0,
+              "y": 0.0
+            },
+            {
+              "h": 260.75,
+              "part": "side_2",
+              "rotated": false,
+              "w": 1828.8,
+              "x": 0.0,
+              "y": 263.95
+            },
+            {
+              "h": 260.75,
+              "part": "bottom",
+              "rotated": false,
+              "w": 738.0,
+              "x": 0.0,
+              "y": 527.9
+            },
+            {
+              "h": 260.75,
+              "part": "top",
+              "rotated": false,
+              "w": 738.0,
+              "x": 0.0,
+              "y": 791.8499999999999
+            },
+            {
+              "h": 254.75,
+              "part": "shelf_1",
+              "rotated": false,
+              "w": 738.0,
+              "x": 741.2,
+              "y": 527.9
+            },
+            {
+              "h": 254.75,
+              "part": "shelf_2",
+              "rotated": false,
+              "w": 738.0,
+              "x": 741.2,
+              "y": 785.8499999999999
+            },
+            {
+              "h": 254.75,
+              "part": "shelf_3",
+              "rotated": false,
+              "w": 738.0,
+              "x": 1482.4,
+              "y": 527.9
+            },
+            {
+              "h": 254.75,
+              "part": "shelf_4",
+              "rotated": false,
+              "w": 738.0,
+              "x": 1482.4,
+              "y": 785.8499999999999
+            }
+          ],
+          "used_area": 2090608.2
+        }
+      ]
+    },
+    {
+      "end_trim": 12.0,
+      "kerf": 3.2,
+      "kind": "1d",
+      "sku": "poplar-1x2-8ft",
+      "stock": [
+        {
+          "cuts": [
+            {
+              "length": 1828.8,
+              "part": "stile_1"
+            }
+          ],
+          "n": 1,
+          "offcut": 585.6,
+          "used": 1828.8
+        },
+        {
+          "cuts": [
+            {
+              "length": 1828.8,
+              "part": "stile_2"
+            }
+          ],
+          "n": 2,
+          "offcut": 585.6,
+          "used": 1828.8
+        },
+        {
+          "cuts": [
+            {
+              "length": 686.0,
+              "part": "rail_1"
+            },
+            {
+              "length": 686.0,
+              "part": "rail_2"
+            }
+          ],
+          "n": 3,
+          "offcut": 1039.2,
+          "used": 1375.2
+        }
+      ],
+      "stock_length": 2438.4
+    }
+  ],
+  "unplaced": []
+}

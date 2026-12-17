@@ -1,0 +1,57 @@
+# Seed design (default, easy to replace): armless lounge chair, ash frame, webbing seat, loose foam cushion.
+# Schema v1 has axis-aligned boxes only: the back is upright (no recline) until rotation lands in schema v2.
+# Axes: x width, y depth (front is 0), z height.
+schema_version: 1
+slug: lounge-chair
+name: "Lounge chair, ash frame, webbing seat, foam cushion"
+kind: chair
+status: draft
+parameters:
+  width: 28in
+  depth: 30in
+  height: 32in
+  seat_h: 16in          # top of the seat rails
+  post: 38              # 2x2 leg and post, actual 38.1
+  rail_w: 89            # 1x4 on edge, actual 88.9
+  rail_t: 19            # actual 19.05
+  back_z: seat_h + 130  # bottom of the lower back rail
+  back_pitch: 180
+  web_n: 5
+  web_w: 50.8           # 2 in webbing
+  web_t: 3
+  web_margin: 100
+  foam_t: 4in
+overall: {w: width, d: depth, h: height}
+materials:
+  ash_2x2:     {class: lumber,  stock: ash-2x2-8ft}
+  ash_1x4:     {class: lumber,  stock: ash-1x4-8ft}
+  webbing_2in: {class: webbing, stock: webbing-jute-2in-30yd}
+  foam_4in:    {class: foam,    stock: foam-hd-4in-48x72}
+parts:
+  - {id: leg_front, layer: frame, material: ash_2x2, l: seat_h, w: post, t: post,
+     repeat: {n: 2, pitch: [width - post, 0, 0]},
+     box: {pos: [0, 0, 0], size: [post, post, seat_h]}}
+  - {id: post_back, layer: frame, material: ash_2x2, l: height, w: post, t: post,
+     repeat: {n: 2, pitch: [width - post, 0, 0]},
+     box: {pos: [0, depth - post, 0], size: [post, post, height]}}
+  - {id: rail_side, layer: frame, material: ash_1x4, l: depth - 2*post, w: rail_w, t: rail_t,
+     repeat: {n: 2, pitch: [width - rail_t, 0, 0]},
+     box: {pos: [0, post, seat_h - rail_w], size: [rail_t, depth - 2*post, rail_w]}}
+  - {id: rail_front, layer: frame, material: ash_1x4, l: width - 2*post, w: rail_w, t: rail_t,
+     box: {pos: [post, 0, seat_h - rail_w], size: [width - 2*post, rail_t, rail_w]}}
+  - {id: rail_rear, layer: frame, material: ash_1x4, l: width - 2*post, w: rail_w, t: rail_t,
+     box: {pos: [post, depth - rail_t, seat_h - rail_w], size: [width - 2*post, rail_t, rail_w]}}
+  - {id: rail_back, layer: frame, material: ash_1x4, l: width - 2*post, w: rail_w, t: rail_t,
+     repeat: {n: 2, pitch: [0, 0, back_pitch]},
+     box: {pos: [post, depth - post, back_z], size: [width - 2*post, rail_t, rail_w]}}
+  - {id: webbing, layer: suspension, material: webbing_2in, l: depth, w: web_w, t: web_t,
+     repeat: {n: web_n, pitch: [(width - 2*web_margin - web_w) / (web_n - 1), 0, 0]},
+     box: {pos: [web_margin, 0, seat_h], size: [web_w, depth, web_t]}}
+  - {id: cushion, layer: padding, material: foam_4in, l: depth - post, w: width, t: foam_t,
+     box: {pos: [0, 0, seat_h + web_t], size: [width, depth - post, foam_t]}}
+joints:
+  - {type: dowel, a: [rail_side, rail_front, rail_rear], b: [leg_front, post_back], fasteners: {sku: dowel-3-8x2, qty: 2}}
+  - {type: dowel, a: rail_back, b: post_back, fasteners: {sku: dowel-3-8x2, qty: 2}}
+  - {type: butt, a: webbing, b: [rail_front, rail_rear], fasteners: {sku: staple-3-8-crown, qty: 4}}
+finish:
+  - {parts: [leg_front, post_back, rail_side, rail_front, rail_rear, rail_back], sand: [120, 180], coats: [{product: danish-oil, n: 2}]}

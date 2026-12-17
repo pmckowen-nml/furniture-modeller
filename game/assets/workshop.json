@@ -1,0 +1,671 @@
+{
+ "_doc": "Workshop dressing. stations: name -> label, at [x, z], footprint [w, d] (the floor marker), items. props: items in room coordinates. An item is a model id from assets/models (downloaded) or assets/models/own (built in Blender) (at [x, y, z] metres, yaw and tilt in degrees, scale), or a stock stack {stock: look key, size_mm: [t, w, l], count, columns} lying along x, or a slab {slab: look key, size_mm: [x, y, z]}. Station item positions are relative to the station.",
+ "stations": {
+  "plan-plinth": {
+   "label": "Plan plinth",
+   "at": [
+    0.0,
+    0.0
+   ],
+   "footprint": [
+    2.6,
+    1.8
+   ],
+   "top": 0.09,
+   "items": [
+    {
+     "slab": "ply_back",
+     "size_mm": [
+      2600,
+      18,
+      1800
+     ],
+     "at": [
+      0,
+      0.081,
+      0
+     ]
+    },
+    {
+     "stock": "pine",
+     "size_mm": [
+      38,
+      89,
+      2600
+     ],
+     "count": 2,
+     "columns": 1,
+     "gap_mm": 0,
+     "at": [
+      0,
+      0,
+      -0.7
+     ],
+     "lay": "wide"
+    },
+    {
+     "stock": "pine",
+     "size_mm": [
+      38,
+      89,
+      2600
+     ],
+     "count": 2,
+     "columns": 1,
+     "gap_mm": 0,
+     "at": [
+      0,
+      0,
+      0.7
+     ],
+     "lay": "wide"
+    },
+    {
+     "stock": "pine",
+     "size_mm": [
+      38,
+      89,
+      2600
+     ],
+     "count": 2,
+     "columns": 1,
+     "gap_mm": 0,
+     "at": [
+      0,
+      0,
+      0.0
+     ],
+     "lay": "wide"
+    }
+   ]
+  },
+  "rack": {
+   "label": "Stock rack",
+   "at": [
+    -5.0,
+    -3.2
+   ],
+   "footprint": [
+    1.6,
+    2.8
+   ],
+   "items": [
+    {
+     "model": "steel_frame_shelves_03",
+     "at": [
+      -0.6,
+      0,
+      0
+     ],
+     "yaw": 90
+    },
+    {
+     "stock": "pine",
+     "size_mm": [
+      38,
+      89,
+      2438
+     ],
+     "count": 12,
+     "columns": 4,
+     "at": [
+      0.35,
+      0.09,
+      0.0
+     ],
+     "yaw": 90
+    },
+    {
+     "stock": "pine",
+     "size_mm": [
+      89,
+      89,
+      900
+     ],
+     "count": 2,
+     "columns": 2,
+     "gap_mm": 1300,
+     "at": [
+      0.35,
+      0,
+      0.0
+     ],
+     "yaw": 0
+    },
+    {
+     "stock": "ply_birch",
+     "size_mm": [
+      18,
+      1219,
+      2438
+     ],
+     "count": 4,
+     "columns": 1,
+     "at": [
+      -0.72,
+      0.6,
+      2.75
+     ],
+     "yaw": 90,
+     "tilt": 80
+    }
+   ]
+  },
+  "mitre-saw": {
+   "label": "Mitre saw",
+   "at": [
+    -3.0,
+    -4.0
+   ],
+   "footprint": [
+    1.7,
+    1.3
+   ],
+   "items": [
+    {
+     "model": "WoodenTable_03",
+     "at": [
+      0,
+      0,
+      -0.45
+     ]
+    },
+    {
+     "model": "mitre_saw",
+     "at": [
+      0,
+      0.83,
+      -0.42
+     ]
+    }
+   ]
+  },
+  "chop-saw": {
+   "label": "Chop saw",
+   "at": [
+    -0.8,
+    -4.0
+   ],
+   "footprint": [
+    1.5,
+    1.3
+   ],
+   "items": [
+    {
+     "model": "wooden_table_02",
+     "at": [
+      0,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "model": "chop_saw",
+     "at": [
+      0,
+      0.8,
+      -0.5
+     ]
+    }
+   ]
+  },
+  "table-saw": {
+   "label": "Table saw",
+   "at": [
+    1.4,
+    -3.6
+   ],
+   "footprint": [
+    1.9,
+    1.9
+   ],
+   "items": [
+    {
+     "model": "table_saw",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  "foam-cutter": {
+   "label": "Foam cutter",
+   "at": [
+    3.6,
+    -4.0
+   ],
+   "footprint": [
+    2.2,
+    1.4
+   ],
+   "items": [
+    {
+     "model": "metal_office_desk",
+     "at": [
+      0,
+      0,
+      -0.48
+     ]
+    },
+    {
+     "model": "foam_cutter",
+     "at": [
+      -0.3,
+      0.79,
+      -0.5
+     ]
+    }
+   ]
+  },
+  "fabric-table": {
+   "label": "Fabric table",
+   "at": [
+    5.0,
+    -1.2
+   ],
+   "footprint": [
+    1.6,
+    2.8
+   ],
+   "items": [
+    {
+     "model": "painted_wooden_table",
+     "at": [
+      0.2,
+      0,
+      0
+     ],
+     "yaw": 90
+    }
+   ]
+  },
+  "assembly-bench": {
+   "label": "Assembly bench",
+   "at": [
+    -4.8,
+    0.7
+   ],
+   "footprint": [
+    1.6,
+    2.8
+   ],
+   "items": [
+    {
+     "model": "painted_wooden_table",
+     "at": [
+      -0.4,
+      0,
+      0
+     ],
+     "yaw": 90
+    },
+    {
+     "model": "bench_vice_01",
+     "at": [
+      -0.05,
+      1.05,
+      1.0
+     ],
+     "yaw": 90
+    },
+    {
+     "model": "hand_plane_no4",
+     "at": [
+      -0.5,
+      0.96,
+      0.3
+     ],
+     "yaw": 70
+    },
+    {
+     "model": "cross_pein_hammer",
+     "at": [
+      -0.3,
+      0.975,
+      -0.2
+     ],
+     "yaw": 20,
+     "tilt": 90
+    },
+    {
+     "model": "measuring_tape_01",
+     "at": [
+      -0.65,
+      0.96,
+      -0.5
+     ],
+     "yaw": 40
+    },
+    {
+     "model": "Drill_01",
+     "at": [
+      -0.4,
+      0.985,
+      -0.85
+     ],
+     "yaw": 110,
+     "tilt": 90
+    },
+    {
+     "model": "handsaw_wood",
+     "at": [
+      -0.75,
+      0.98,
+      0.75
+     ],
+     "yaw": 10,
+     "roll": 90
+    }
+   ]
+  },
+  "weld-table": {
+   "label": "Weld table",
+   "at": [
+    -4.8,
+    3.5
+   ],
+   "footprint": [
+    1.6,
+    2.0
+   ],
+   "items": [
+    {
+     "model": "weld_table",
+     "at": [
+      -0.3,
+      0,
+      -0.1
+     ]
+    },
+    {
+     "model": "portable_welding_cart",
+     "at": [
+      -0.75,
+      0,
+      1.2
+     ],
+     "yaw": 120
+    }
+   ]
+  },
+  "finish-booth": {
+   "label": "Finish booth",
+   "at": [
+    4.9,
+    2.3
+   ],
+   "footprint": [
+    1.9,
+    1.9
+   ],
+   "items": [
+    {
+     "model": "finish_booth",
+     "at": [
+      0.2,
+      0,
+      0
+     ],
+     "yaw": -90
+    },
+    {
+     "model": "small_wooden_table_01",
+     "at": [
+      0.4,
+      0,
+      1.35
+     ],
+     "yaw": 0
+    },
+    {
+     "model": "spray_paint_bottles",
+     "at": [
+      0.4,
+      0.53,
+      1.35
+     ],
+     "yaw": 60
+    }
+   ]
+  },
+  "sewing-machine": {
+   "label": "Sewing machine",
+   "at": [
+    3.0,
+    4.2
+   ],
+   "footprint": [
+    1.5,
+    1.5
+   ],
+   "items": [
+    {
+     "model": "wooden_table_02",
+     "at": [
+      0,
+      0,
+      0.3
+     ],
+     "yaw": 180,
+     "scale": 0.94
+    },
+    {
+     "model": "sewing_machine",
+     "at": [
+      0,
+      0.752,
+      0.3
+     ],
+     "yaw": 180
+    },
+    {
+     "model": "metal_stool_01",
+     "at": [
+      0.1,
+      0,
+      -0.45
+     ],
+     "scale": 0.55
+    }
+   ]
+  },
+  "inspection-stand": {
+   "label": "Inspection stand",
+   "at": [
+    0.0,
+    3.6
+   ],
+   "footprint": [
+    1.9,
+    1.0
+   ],
+   "top": 0.3,
+   "items": [
+    {
+     "slab": "ply_birch",
+     "size_mm": [
+      1800,
+      18,
+      900
+     ],
+     "at": [
+      0,
+      0.291,
+      0
+     ]
+    },
+    {
+     "stock": "pine",
+     "size_mm": [
+      38,
+      282,
+      1700
+     ],
+     "count": 2,
+     "columns": 2,
+     "gap_mm": 700,
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "lay": "edge"
+    }
+   ]
+  }
+ },
+ "props": [
+  {
+   "model": "tool_cart",
+   "at": [
+    -3.7,
+    0,
+    2.3
+   ],
+   "yaw": 80
+  },
+  {
+   "model": "metal_tool_chest",
+   "at": [
+    -4.45,
+    0,
+    -4.7
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "drill_press_01",
+   "at": [
+    5.5,
+    0.8,
+    -4.5
+   ],
+   "yaw": -90
+  },
+  {
+   "model": "wooden_table_02",
+   "at": [
+    5.4,
+    0,
+    -4.4
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "wooden_crate_01",
+   "at": [
+    5.4,
+    0,
+    4.5
+   ],
+   "yaw": 15
+  },
+  {
+   "model": "cardboard_box_01",
+   "at": [
+    4.6,
+    0,
+    4.6
+   ],
+   "yaw": -20
+  },
+  {
+   "model": "cardboard_box_01",
+   "at": [
+    5.5,
+    0.35,
+    4.5
+   ],
+   "yaw": 40
+  },
+  {
+   "model": "korean_fire_extinguisher_01",
+   "at": [
+    -0.9,
+    0,
+    4.75
+   ],
+   "yaw": 180
+  },
+  {
+   "model": "ladder_sectioned_01",
+   "at": [
+    5.75,
+    0,
+    0.9
+   ],
+   "yaw": -90,
+   "tilt": -8
+  },
+  {
+   "model": "wall_clock",
+   "at": [
+    0.0,
+    2.45,
+    -4.99
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "hand_truck",
+   "at": [
+    -5.4,
+    0,
+    4.6
+   ],
+   "yaw": 150
+  },
+  {
+   "model": "rollershutter_door",
+   "at": [
+    -2.2,
+    0,
+    5.0
+   ],
+   "yaw": 180
+  },
+  {
+   "model": "plastic_broom",
+   "at": [
+    5.75,
+    0,
+    -2.9
+   ],
+   "yaw": -90
+  },
+  {
+   "model": "propane_tank",
+   "at": [
+    -5.6,
+    0,
+    2.2
+   ],
+   "yaw": 0
+  },
+  {
+   "model": "steel_frame_shelves_01",
+   "at": [
+    1.0,
+    0,
+    4.72
+   ],
+   "yaw": 180,
+   "scale": 0.1
+  },
+  {
+   "model": "bar_clamps",
+   "at": [
+    -5.93,
+    1.95,
+    0.7
+   ],
+   "yaw": 90
+  }
+ ],
+ "lamp": {
+  "model": "hanging_industrial_lamp",
+  "drop": 1.34
+ }
+}
